@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Agri Intelligence">
+<title>Agri Intelligence</title>
+<rect width="64" height="64" rx="14" fill="#0b3b2c"/>
+<path d="M14 50C12 30 25 14 50 14c0 25-16 38-36 36Z" fill="#34d399"/>
+<path d="M18 46L39 25" stroke="#0b3b2c" stroke-width="3.5" stroke-linecap="round"/>
+</svg>

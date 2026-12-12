@@ -1,0 +1,19 @@
+# Render Blueprint for the FastAPI backend.
+# Secrets (sync: false) are entered in the Render dashboard, never committed.
+services:
+  - type: web
+    name: agri-intelligence-api
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: APP_ENV
+        value: production
+      - key: CORS_ORIGINS
+        sync: false   # e.g. https://agri-intelligence.vercel.app
+      - key: DATABASE_URL
+        sync: false   # Supabase Postgres connection string (contains the DB password - server only)

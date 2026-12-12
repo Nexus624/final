@@ -1,0 +1,876 @@
+{
+  "app": {
+    "name": "Agri Intelligence",
+    "tagline": "SMART AGRICULTURE. SMARTER DECISIONS.",
+    "skipToContent": "Skip to main content",
+    "logoAlt": "Agri Intelligence logo"
+  },
+  "language": {
+    "label": "Language",
+    "switcherLabel": "Choose language",
+    "en": "English",
+    "kn": "ಕನ್ನಡ"
+  },
+  "nav": {
+    "groups": {
+      "main": "Mandi markets (India)",
+      "workspace": "Plan & reports",
+      "tools": "Data & settings"
+    },
+    "openMenu": "Open menu",
+    "menuTitle": "Menu",
+    "more": "More",
+    "items": {
+      "home": {
+        "label": "Dashboard",
+        "technical": "Market overview",
+        "description": "Today's mandi situation for your crop and area: prices, arrivals, alerts and forecast."
+      },
+      "myCrops": {
+        "label": "My Crops",
+        "technical": "Farmer preferences",
+        "description": "Choose the crops you grow and your usual quantity. Every page starts with them."
+      },
+      "pricePrediction": {
+        "label": "Price Prediction",
+        "technical": "Price forecasting",
+        "description": "Expected prices for the next 7 days in any mandi, with how accurate the method has been there."
+      },
+      "bestMarket": {
+        "label": "Best Market",
+        "technical": "Net-revenue recommendation",
+        "description": "Where you keep the most money after transport and other costs, among mandis that reported your crop."
+      },
+      "simulation": {
+        "label": "What-if",
+        "technical": "What-if simulation",
+        "description": "See how the price in a mandi could move if more or fewer crops arrive. Results are simulated, not forecasts."
+      },
+      "reports": {
+        "label": "Reports",
+        "technical": "Market report",
+        "description": "A printable report of one crop's prices across mandis in your area, with alerts. Save as PDF or download CSV."
+      },
+      "settings": {
+        "label": "Settings",
+        "technical": "Settings",
+        "description": "Language, alert thresholds and system status."
+      },
+      "mandiPrices": {
+        "label": "Mandi Prices",
+        "technical": "Market price explorer",
+        "description": "Latest min, max and modal prices by state, district, mandi and variety, with history and net-return comparison."
+      },
+      "marketSignals": {
+        "label": "Supply & Price Alerts",
+        "technical": "Supply-demand signals",
+        "description": "Where arrivals are unusually high or low and where prices moved sharply — with the numbers behind each alert."
+      },
+      "marketMap": {
+        "label": "Market Map",
+        "technical": "Mandi directory and map",
+        "description": "All states and union territories, and the mandis that appear in the stored records."
+      },
+      "dataSources": {
+        "label": "Data Sources",
+        "technical": "Source sync and imports",
+        "description": "Official data sources, refresh status, sync log, CSV import and demo data."
+      }
+    }
+  },
+  "units": {
+    "currency": "Indian Rupee (₹)",
+    "perQuintal": "₹ / quintal",
+    "perQuintalShort": "per quintal",
+    "quintal": "Quintal",
+    "quintals": "quintals",
+    "qtl": "qtl",
+    "qtlPerDay": "qtl/day",
+    "km": "km",
+    "days": "days",
+    "quintalExplained": "1 quintal = 100 kg"
+  },
+  "status": {
+    "apiChecking": "Checking server…",
+    "apiOnline": "Server online",
+    "apiOffline": "Server offline",
+    "apiDegraded": "Server has problems"
+  },
+  "assistant": {
+    "title": "Agri AI Assistant",
+    "subtitle": "Answers from stored mandi records",
+    "open": "Open the Agri AI Assistant",
+    "close": "Close assistant",
+    "reset": "Start a new conversation",
+    "welcome": "Namaste! Ask me about mandi prices, the best market, forecasts, arrivals or alerts.",
+    "grounded": "I only answer from stored records and show the source and date. I never make up prices.",
+    "placeholder": "Ask about prices, markets, arrivals…",
+    "inputLabel": "Your question",
+    "send": "Send",
+    "typing": "Assistant is typing",
+    "error": "Sorry, the assistant could not answer. Please try again.",
+    "dataUsed": "Data used for this answer",
+    "sourceLabel": "Source",
+    "storedRecords": "Stored mandi records",
+    "syntheticNote": "This answer uses demo data, not real market prices.",
+    "aiFallback": "The AI service did not respond, so this is the built-in answer.",
+    "chips": {
+      "price": "Tomato price today",
+      "best": "Best market for onion",
+      "forecast": "Tomato price forecast",
+      "excess": "Where are arrivals too high?",
+      "arrivals": "Onion arrivals",
+      "explain": "Explain the alert",
+      "report": "Market report",
+      "transport": "Transport cost for 40 km"
+    },
+    "answers": {
+      "price": {
+        "markets": "Latest {{crop}} prices in the mandi you asked about:",
+        "district": "Latest {{crop}} prices in your district:",
+        "state": "Latest {{crop}} prices in your state:",
+        "india": "Latest {{crop}} prices (all India):"
+      },
+      "range": "range {{min}} – {{max}}",
+      "best": {
+        "net": "For {{qty}} quintals of {{crop}}, {{market}} gives the best net return after transport.",
+        "gross": "{{market}} has the highest recent {{crop}} price. Tell me your distance to each market to compare what you keep after transport.",
+        "notHighest": "{{market}} pays more per quintal, but you would keep {{amount}} less after transport.",
+        "netValue": "you keep {{amount}}",
+        "needDistance": "Net return needs distances. Ask e.g. “best market for onion, 40 km to Kolar”."
+      },
+      "qtyAssumed": "Quantity assumed: {{qty}} quintals.",
+      "forecast": {
+        "up": "{{crop}} in {{market}}: expected around {{price}} by {{date}} (likely {{low}} – {{high}}), higher than now.",
+        "down": "{{crop}} in {{market}}: expected around {{price}} by {{date}} (likely {{low}} – {{high}}), lower than now.",
+        "flat": "{{crop}} in {{market}}: expected to stay around {{price}} by {{date}} (likely {{low}} – {{high}}).",
+        "basis": "Last price {{last}} on {{date}}.",
+        "beats": "The method was more accurate than simply repeating the last price in testing.",
+        "noBeat": "In testing, the method was not more accurate than repeating the last price — treat it with care."
+      },
+      "forecastUnavailable": "There is not enough recent {{crop}} price history for a reliable forecast.",
+      "allCrops": "all crops",
+      "arrivals": {
+        "title": "Recent arrivals of {{crop}} (quintals per day):",
+        "row": "normal {{normal}} · {{ratio}}× normal · {{date}}"
+      },
+      "excess": {
+        "title": "Mandis where arrivals are well above normal:",
+        "value": "+{{pct}}%"
+      },
+      "report": {
+        "summary": "Latest report {{date}}: {{markets}} mandis reported {{crops}} commodities.",
+        "best": "Highest {{crop}} prices:",
+        "alerts": "Alerts"
+      },
+      "transport": {
+        "result": "{{km}} km with {{qty}} quintals: about {{total}} ({{perQtl}} per quintal).",
+        "basis": "Using ₹{{rate}} per quintal per km plus {{handling}} handling per quintal (change these in Settings)."
+      },
+      "needDistance": "How far is the market (in km)? I use ₹{{rate}} per quintal per km.",
+      "needCrop": "Which crop? For example: tomato, onion, paddy, cotton.",
+      "noData": "No mandi records are stored yet. Add the data.gov.in key, import a report or load demo data in Data Sources.",
+      "noCropData": "I have no recent records for {{crop}}.",
+      "noArrivals": "There are no arrival quantities in the stored records for {{crop}}.",
+      "noArrivalsPrices": "Prices for {{crop}} are stored, but the records have no arrival quantities.",
+      "noExcess": "No mandi has unusually high arrivals right now.",
+      "noAlerts": "No alerts right now — prices and arrivals look normal.",
+      "unavailable": "I could not get that information just now. Please try again.",
+      "help": "I can tell you: today's price, the best market after transport, a 7-day forecast, arrivals, where supply is too high, why an alert was raised, a market report and transport cost."
+    }
+  },
+  "myCrops": {
+    "emptyTitle": "No crops chosen yet",
+    "emptyHint": "Tap your crops below. Best Market, Price Prediction, What-if and Reports will open with them.",
+    "chooseTitle": "Choose your crops",
+    "chooseSubtitle": "All crops reported in Indian mandis. Up to {{max}}. Saved on this device only.",
+    "search": "Find a crop",
+    "searchPlaceholder": "Type in any language, e.g. tomato, ಟೊಮೆಟೊ, टमाटर",
+    "usualQuantity": "Usual quantity (quintals)",
+    "saved": "Saved on this device.",
+    "noMatch": "No crop matches this name.",
+    "remove": "Remove {{crop}}",
+    "topPrices": "Highest prices in your area",
+    "noPrices": "No recent prices in your area."
+  },
+  "prediction": {
+    "chooseCropHint": "Pick your crop above to see a 7-day price forecast for mandis in your area.",
+    "accuracy": {
+      "title": "How accurate has each method been here?",
+      "model": "Method",
+      "mae": "Average error",
+      "mape": "Average error (%)",
+      "used": "used",
+      "method": "Tested on this mandi's own past prices: {{windows}} rolling tests, {{points}} predicted days."
+    },
+    "models": {
+      "naive": "Last price (baseline)",
+      "seasonal_naive": "Same day last week",
+      "moving_average": "7-day average",
+      "arima": "ARIMA (statistical)",
+      "random_forest": "Random forest (machine learning)"
+    },
+    "chartTitle": "Recorded and predicted price",
+    "chart": {
+      "history": "Recorded price",
+      "forecast": "Predicted price",
+      "range": "Likely range (80%)",
+      "lastRecord": "Last record"
+    },
+    "needsHistory": {
+      "title": "Not enough price history yet",
+      "body": "A forecast needs at least {{needed}} days of prices from this mandi; {{available}} stored so far. Each daily refresh adds one day.",
+      "load": "Load past prices for {{crop}} in {{state}}",
+      "loading": "Loading past prices… this can take a few minutes.",
+      "done": "Loaded {{fetched}} past records ({{inserted}} new).",
+      "oneDay": "Only one day of prices is stored so far, so there is no trend line yet.",
+      "loadMarket": "Load past prices for {{crop}} at {{market}}"
+    }
+  },
+  "bestMarket": {
+    "chooseCrop": "Choose a crop",
+    "chooseCropHint": "Pick your crop above to compare mandis by what you keep after costs.",
+    "noPrices": "No recent {{crop}} prices in this area",
+    "noPricesHint": "No stored record matches. Choose another state or district, or refresh official data on the Data Sources page.",
+    "pickTitle": "Mandis that reported {{crop}}",
+    "pickSubtitle": "Highest prices first. Tap to add or remove (up to {{max}}), then enter distances below.",
+    "narrow": "{{count}} mandis reported this crop. Choose a state or district to see the rest.",
+    "pickOne": "Select at least one mandi to compare."
+  },
+  "simulation": {
+    "title": "What if arrivals change?",
+    "subtitle": "Estimate how the price in one mandi could react. This is a simulation, not a forecast.",
+    "chooseCropHint": "Pick your crop above, then a mandi, to try a what-if scenario.",
+    "arrivalChange": "Change in arrivals: {{pct}}%",
+    "fewer": "−50% (fewer crops)",
+    "more": "+100% (more crops)",
+    "transport": "Transport (₹ per quintal)",
+    "flexibility": "Assumed price flexibility",
+    "flexibilityHint": "Used only if this mandi's history cannot support an estimate. 0.5 = 10% more arrivals → about 5% lower price.",
+    "run": "Simulate",
+    "label": "SIMULATED result — not a forecast and not reported data.",
+    "now": "Now (last report)",
+    "scenario": "Scenario",
+    "arrivals": "Arrivals per day (7-day average)",
+    "price": "Modal price (₹/quintal)",
+    "youLose": "In this scenario you would keep {{amount}} less.",
+    "youGain": "In this scenario you would keep {{amount}} more.",
+    "curve": "Simulated price for different changes in arrivals",
+    "basisEstimated": "Price flexibility {{flex}} estimated from {{points}} days of this mandi's own prices and arrivals (fit R² {{r2}}).",
+    "basisAssumed": "Price flexibility {{flex}} is your assumption: {{reason}}",
+    "lastReport": "Variety {{variety}}, last report {{date}}.",
+    "reasons": {
+      "too_few_arrival_days": "this mandi has only {{points}} days with arrival quantities (30 needed).",
+      "arrivals_constant": "arrival quantities never change in these records.",
+      "no_inverse_relationship": "in these records prices did not fall when arrivals rose."
+    }
+  },
+  "reports": {
+    "chooseCropHint": "Pick a crop above to build a report for your area.",
+    "title": "{{crop}} market report — {{area}}",
+    "generated": "Prepared on {{date}} from stored mandi records",
+    "print": "Print / save PDF",
+    "csv": "Download CSV",
+    "mandis": "Mandis reporting",
+    "average": "Average modal price",
+    "perQtl": "₹ per quintal, latest report per mandi",
+    "highest": "Highest",
+    "lowest": "Lowest",
+    "alerts": "Supply and price alerts",
+    "noAlerts": "No unusual arrivals or price moves in this area.",
+    "printDoc": {
+      "kicker": "Mandi price report",
+      "perQtl": "₹ per quintal",
+      "chartNote": "Dot: median mandi price in each state. Line: lowest to highest mandi. Unusual prices are left out.",
+      "table": "Prices by mandi",
+      "flagNote": "* Unusual price (more than 10× from the day's median): shown as reported, left out of the summary.",
+      "footer": "Prices as reported by mandis; latest report per mandi. These are reported prices, not forecasts.",
+      "synthetic": "Includes SYNTHETIC test records — not real market data."
+    }
+  },
+  "settings": {
+    "languageTitle": "Language",
+    "languageDescription": "The whole app changes instantly. Your choice is remembered on this device.",
+    "unitLabel": "Standard unit",
+    "configTitle": "App connection",
+    "configDescription": "Address of the analysis server used by this app.",
+    "apiBaseUrl": "Server address",
+    "marketRules": {
+      "title": "Alert rules for mandi markets",
+      "description": "Thresholds used for supply and price alerts. Changes apply to every page and the assistant.",
+      "recent_days": "Recent window (days)",
+      "baseline_days": "Comparison window (days)",
+      "min_baseline_points": "Minimum earlier reports",
+      "excess_arrival_ratio": "Excess arrivals at (× normal)",
+      "high_excess_arrival_ratio": "High excess at (× normal)",
+      "shortage_arrival_ratio": "Shortage at (× normal)",
+      "severe_shortage_arrival_ratio": "Severe shortage at (× normal)",
+      "price_move_pct": "Price move to flag (%)",
+      "zscore_threshold": "Unusual price (z-score)",
+      "volatility_cv_pct": "Unstable prices at (%)",
+      "perishable_shelf_days": "Perishable if shelf life ≤ (days)",
+      "max_data_age_days": "Ignore markets without a report for (days)",
+      "save": "Save rules",
+      "saved": "Rules saved.",
+      "reset": "Undo changes"
+    }
+  },
+  "health": {
+    "title": "Server status",
+    "description": "Live result of the server health check.",
+    "refresh": "Refresh",
+    "contacting": "Contacting server…",
+    "unreachable": "Server unreachable",
+    "status": "Status",
+    "version": "Version",
+    "environment": "Environment",
+    "uptime": "Running for",
+    "checkedAt": "Checked at {{time}}",
+    "technicalDetail": "Technical detail",
+    "values": {
+      "ok": "OK",
+      "degraded": "Problem",
+      "not_configured": "Not set up",
+      "error": "Error"
+    },
+    "deps": {
+      "analytics_stack": "Analysis libraries",
+      "database": "Database"
+    },
+    "depDescriptions": {
+      "analytics_stack": "Tools used to calculate prices and predictions.",
+      "database": "Stores imported market data and your settings."
+    }
+  },
+  "errors": {
+    "network": "Cannot reach the server. Please check your connection and try again.",
+    "timeout": "The server took too long to respond. Please try again.",
+    "http": "The server returned an error (code {{status}}).",
+    "unknown": "Something went wrong. Please try again.",
+    "codes": {
+      "not_found": "The requested item was not found.",
+      "validation_failed": "Some information is not valid.",
+      "insufficient_data": "There is not enough data to calculate this reliably.",
+      "insufficient_history": "Not enough continuous daily history to predict prices for this crop and market.",
+      "request_validation_error": "Some fields in the request are not valid.",
+      "internal_error": "The server had an unexpected problem.",
+      "service_unavailable": "This service is not available right now.",
+      "no_dataset": "No market data has been imported yet.",
+      "no_series": "The dataset has no records for this crop and market.",
+      "dataset_not_found": "That dataset no longer exists.",
+      "missing_columns": "Required columns are missing: {{missing}}.",
+      "empty_file": "The file is empty.",
+      "no_rows": "The file has a header but no data rows.",
+      "not_csv": "Only .csv files can be uploaded.",
+      "file_too_large": "The file is larger than 15 MB.",
+      "too_many_rows": "The file has too many rows.",
+      "unreadable_csv": "The file could not be read as CSV.",
+      "no_valid_rows": "No valid rows to import — see the problems listed.",
+      "unknown_location": "Unknown location.",
+      "unknown_crop": "Unknown crop.",
+      "sync_too_soon": "Prices were refreshed a short while ago, so the stored data is current. To download again anyway, use the second refresh button.",
+      "sync_in_progress": "A refresh is already running. Please wait until it finishes.",
+      "source_not_configured": "The data.gov.in API key is not set on the server. Run set-api-key.bat, then restart the app.",
+      "rate_limited": "Too many requests. Please wait a minute and try again."
+    }
+  },
+  "common": {
+    "retry": "Try again",
+    "loading": "Loading…",
+    "calculating": "Calculating… (the first time can take a few seconds)",
+    "optional": "Optional",
+    "yes": "Yes",
+    "no": "No",
+    "notAvailable": "—",
+    "viewAll": "View all",
+    "reportedOn": "reported {{date}}",
+    "done": "Done",
+    "source": "Source",
+    "showDetails": "Show details",
+    "hideDetails": "Hide details",
+    "forecastDisclaimer": "A forecast is an estimate from past prices, not a guarantee. Weather, policy and sudden arrivals can change prices."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you asked for does not exist.",
+    "back": "Back to Home"
+  },
+  "severity": {
+    "high": "High",
+    "medium": "Medium",
+    "low": "Low"
+  },
+  "freshness": {
+    "live": "Live",
+    "today": "Today",
+    "recent": "Last reported",
+    "historical": "Historical",
+    "unavailable": "No data",
+    "help": {
+      "live": "Reported today and fetched from the source within the last 3 hours.",
+      "today": "Reported today (India time).",
+      "recent": "Most recent report is from the last 7 days.",
+      "historical": "Most recent report is older than 7 days — not current.",
+      "unavailable": "No report is stored for this selection."
+    }
+  },
+  "dataKind": {
+    "observed": "Reported data",
+    "synthetic": "Demo data",
+    "observedHelp": "Prices reported by markets (official source or an imported report).",
+    "syntheticHelp": "Generated demo records for testing. Not real market prices."
+  },
+  "basis": {
+    "observed": "Observed",
+    "estimated": "Estimated",
+    "observedHelp": "Measured directly from reported prices or arrivals.",
+    "estimatedHelp": "Calculated by this app from reported figures; it is not an official number."
+  },
+  "categories": {
+    "cereals": "Cereals",
+    "pulses": "Pulses",
+    "oilseeds": "Oilseeds",
+    "vegetables": "Vegetables",
+    "fruits": "Fruits",
+    "spices": "Spices",
+    "commercial": "Commercial crops"
+  },
+  "header": {
+    "notifications": "Alerts",
+    "noNotifications": "No high or medium alerts for your area right now.",
+    "search": "Search",
+    "searchPlaceholder": "Search crop, state, district or mandi…",
+    "noResults": "Nothing found.",
+    "groups": {
+      "pages": "Pages",
+      "crops": "Crops",
+      "states": "States & UTs",
+      "districts": "Districts",
+      "mandis": "Mandis"
+    }
+  },
+  "location": {
+    "title": "Your location",
+    "allIndia": "All India",
+    "state": "State / UT",
+    "states": "States",
+    "uts": "Union territories",
+    "ut": "Union territory",
+    "stateOne": "State",
+    "district": "District",
+    "allDistricts": "All districts",
+    "mandi": "Mandi",
+    "allMandis": "All mandis",
+    "noMandisYet": "No mandis with stored records here yet.",
+    "pin": "PIN code",
+    "find": "Find",
+    "nearby": "Use my location",
+    "pinInvalid": "Enter a 6-digit PIN code.",
+    "pinFound": "Found {{district}}, {{state}}.",
+    "pinNeedsKey": "PIN lookup needs the data.gov.in key on the server. Choose your state and district instead.",
+    "geoUnsupported": "This browser cannot share your location.",
+    "nearbyFound": "Nearest mandi with known location: {{market}} (about {{km}} km).",
+    "noNearby": "No mandi with known coordinates within 150 km. Choose from the list instead.",
+    "geoDenied": "Location permission was not given."
+  },
+  "filters": {
+    "crop": "Crop",
+    "allCrops": "All crops",
+    "chooseCrop": "Choose a crop",
+    "variety": "Variety",
+    "allVarieties": "All varieties",
+    "date": "Date"
+  },
+  "metrics": {
+    "recent_price": "Recent price",
+    "baseline_price": "Usual price",
+    "last_price": "Last price",
+    "price_change_pct": "Price change",
+    "last_change_pct": "Change on last day",
+    "zscore": "Unusualness (z-score)",
+    "volatility_cv_pct": "Price swings (14 days)",
+    "same_season_last_year_price": "Same season last year",
+    "supply_qtl_per_day": "Arrivals",
+    "normal_arrivals_qtl_per_day": "Normal arrivals",
+    "arrival_ratio": "Arrivals vs normal",
+    "traded_qtl_per_day": "Traded quantity",
+    "estimated_demand_qtl_per_day": "Estimated demand",
+    "estimated_surplus_qtl_per_day": "Estimated surplus",
+    "estimated_shortage_qtl_per_day": "Estimated shortage",
+    "supply_share_in_state_pct": "Share of state arrivals",
+    "shelf_life_days": "Shelf life"
+  },
+  "signals": {
+    "types": {
+      "excess_arrivals": "Excess arrivals",
+      "oversupply": "Oversupply",
+      "wastage_risk": "Wastage risk",
+      "shortage": "Shortage",
+      "price_drop": "Price fall",
+      "price_rise": "Price rise",
+      "volatility": "Unstable prices"
+    },
+    "farmer": {
+      "excess_arrivals": "{{market}}: {{pct}}% more {{crop}} is arriving than normal.",
+      "oversupply": "{{market}}: more {{crop}} is arriving than buyers usually take, and the price has fallen {{pct}}%.",
+      "shortage": "{{market}}: {{pct}}% less {{crop}} is arriving than normal. Prices may hold or rise.",
+      "price_drop": "{{market}}: the {{crop}} price is {{pct}}% below its usual level.",
+      "price_rise": "{{market}}: the {{crop}} price is {{pct}}% above its usual level.",
+      "volatility": "{{market}}: {{crop}} prices are swinging a lot (about {{pct}}% day to day).",
+      "wastage_risk": "{{market}}: {{crop}} keeps only about {{pct}} days and arrivals are high — sell or store quickly to avoid losses."
+    },
+    "method": {
+      "excess_arrivals": "Average daily arrivals in the recent window are compared with the normal level (same season last year, or the median of the earlier window).",
+      "oversupply": "Arrivals are above normal and the price has fallen against its usual level. Demand is estimated, so this is an estimate.",
+      "wastage_risk": "Arrivals are above normal, the price is falling and the crop is perishable (short shelf life).",
+      "shortage": "Arrivals are well below normal. The shortage size is estimated from the normal level.",
+      "price_drop": "The recent median price is compared with the median of the earlier window, and with how unusual the latest price is (z-score).",
+      "price_rise": "The recent median price is compared with the median of the earlier window, and with how unusual the latest price is (z-score).",
+      "volatility": "Standard deviation of daily price changes over the last 14 reports, as a percentage of the mean."
+    },
+    "normalBasis": {
+      "same_season_last_year": "Normal level: same season last year",
+      "baseline_median": "Normal level: median of the earlier window"
+    },
+    "demandBasis": {
+      "observed_traded_quantity": "Traded quantity (reported)",
+      "same_season_last_year": "Normal arrivals, same season last year",
+      "baseline_median": "Normal arrivals, earlier window",
+      "unavailable": "Not available"
+    },
+    "why": "Why this alert?",
+    "windows": "Recent: {{recentFrom}} – {{recentTo}}. Compared with: {{baseline}}.",
+    "noBaseline": "not enough earlier data",
+    "estimatedNote": "Estimated demand, surplus and shortage are calculated by this app from arrivals. They are not official government figures.",
+    "filterType": "Alert type",
+    "allTypes": "All types",
+    "filterSeverity": "Severity",
+    "allSeverities": "All severities",
+    "noArrivalsNote": "These records have no arrival quantities (the daily price datasets do not include them), so only price alerts are possible. Import Agmarknet arrival reports to see supply alerts.",
+    "alertsTitle": "Alerts ({{count}})",
+    "alertsSubtitle": "Most serious first. Open an alert to see the numbers behind it.",
+    "noneTitle": "No alerts",
+    "noneDescription": "Prices and arrivals are within the normal range for this selection.",
+    "noDataTitle": "No recent records",
+    "noDataDescription": "There are no recent records for this selection. Try another crop or area, or refresh the data sources.",
+    "more": "Showing {{shown}} of {{total}} alerts. Narrow the filters to see others.",
+    "marketsTitle": "Markets: supply and demand",
+    "marketsSubtitle": "Arrivals are observed. Demand is estimated.",
+    "cols": {
+      "status": "Situation",
+      "demandBasis": "Demand estimated from"
+    },
+    "howTitle": "How these alerts are calculated",
+    "how": {
+      "windows": "The last {{recent}} days are compared with the {{baseline}} days before them.",
+      "supply": "Arrivals at {{high}}× normal or more count as excess; at {{low}}× normal or less as shortage.",
+      "price": "A price move of {{pct}}% or more, or an unusual price (z-score {{z}} or more), is flagged.",
+      "volatility": "Day-to-day price swings of {{cv}}% or more are flagged as unstable.",
+      "demand": "Demand is taken from the reported traded quantity when available; otherwise from normal arrivals. It is always labelled as estimated.",
+      "stale": "Markets with no report in the last {{days}} days are left out.",
+      "rulesLink": "The thresholds can be changed in Settings."
+    }
+  },
+  "dashboard": {
+    "title": "Market dashboard",
+    "subtitle": "Mandi prices and supply for {{place}}",
+    "crop": "Crop",
+    "chooseCrop": "Choose a crop to see alerts.",
+    "noTrend": "No price history for this crop here yet.",
+    "noArrivals": "These records have no arrival quantities.",
+    "kpi": {
+      "latest": "Latest report",
+      "markets": "Mandis reporting",
+      "commodities": "Commodities reported",
+      "states": "States & UTs with data",
+      "onLatest": "on the latest date",
+      "statesHint": "in stored records"
+    },
+    "priceTrend": {
+      "title": "{{crop}} price trend",
+      "subtitle": "Median modal price across reporting mandis (₹/quintal)",
+      "series": "Median price"
+    },
+    "arrivalTrend": {
+      "title": "{{crop}} arrivals",
+      "subtitle": "Total reported arrivals per day (quintals)",
+      "series": "Arrivals"
+    },
+    "alerts": {
+      "title": "Supply and price alerts",
+      "subtitle": "What changed in the markets",
+      "none": "No alerts for this crop and area."
+    },
+    "best": {
+      "title": "Highest reported prices",
+      "subtitle": "Last 7 days, before transport costs",
+      "none": "No recent prices for this crop here.",
+      "note": "The highest price is not always the best deal. Compare net returns after transport before you travel.",
+      "compare": "Compare net returns"
+    },
+    "forecast": {
+      "title": "Price forecast (7 days)",
+      "subtitle": "From past prices in one mandi",
+      "needMarket": "Choose a crop with recent prices to see a forecast.",
+      "unavailable": "Not enough history in {{market}} for a reliable forecast.",
+      "up": "{{market}}: expected around {{price}} by {{date}} (likely {{low}} – {{high}}), higher than now.",
+      "down": "{{market}}: expected around {{price}} by {{date}} (likely {{low}} – {{high}}), lower than now.",
+      "flat": "{{market}}: expected to stay around {{price}} by {{date}} (likely {{low}} – {{high}}).",
+      "basis": "Last price {{last}} on {{date}}; {{days}} days of history used."
+    },
+    "regional": {
+      "title": "Regional market activity",
+      "subtitle": "States with the most reports on the latest date",
+      "none": "No reports on the latest date.",
+      "row": "{{markets}} mandis · {{crops}} crops",
+      "map": "Open map"
+    },
+    "empty": {
+      "title": "No mandi data yet",
+      "description": "Nothing is shown until real records are stored. You can:",
+      "optionApi": "Add a free data.gov.in API key on the server and refresh — daily Agmarknet prices for all of India.",
+      "optionCsv": "Import a price/arrival report exported from Agmarknet (CSV).",
+      "optionDemo": "Load clearly labelled demo data to try the app.",
+      "cta": "Go to Data Sources"
+    },
+    "areaEmpty": {
+      "title": "No records for {{place}}",
+      "description": "Choose a nearby district or All India in the location menu, or refresh the data sources."
+    },
+    "demoBanner": {
+      "title": "These are DEMO numbers, not live mandi prices",
+      "text": "Add your free data.gov.in key and press “Refresh now” on Data Sources to load real Agmarknet prices for all of India. Then delete the demo data there.",
+      "cta": "Get live data"
+    }
+  },
+  "mandi": {
+    "table": {
+      "title": "Latest mandi prices",
+      "titleCrop": "Latest {{crop}} prices",
+      "subtitle": "Latest report per mandi and variety (last 30 days)",
+      "onDate": "Reports on {{date}}",
+      "emptyTitle": "No prices found",
+      "emptyDescription": "No stored records match these filters. Try another date, crop or area.",
+      "select": "Select",
+      "selectMarket": "Select {{market}} to compare",
+      "selectHint": "Tick up to {{max}} mandis to see their history and compare net returns.",
+      "min": "Min",
+      "max": "Max",
+      "modal": "Modal",
+      "arrivals": "Arrivals",
+      "date": "Reported",
+      "units": "Prices in ₹ per quintal.",
+      "truncated": "Showing {{shown}} of {{total}} rows — narrow the filters to see more.",
+      "compareTop": "Compare the top 3 mandis",
+      "unusualHigh": "Unusually high – check the source",
+      "unusualLow": "Unusually low – check the source",
+      "unusualNote": "{{count}} prices are more than 10× above or below the median for the same crop that day. They are shown exactly as reported, and marked."
+    },
+    "history": {
+      "title": "Price history",
+      "subtitle": "Most reported variety in each mandi",
+      "measure": "Show",
+      "price": "Price",
+      "arrivals": "Arrivals",
+      "period": "Period",
+      "days_one": "{{count}} day",
+      "days_other": "{{count}} days",
+      "none": "No history for these mandis in this period.",
+      "noArrivals": "These records have no arrival quantities."
+    },
+    "net": {
+      "title": "Net return comparison",
+      "subtitle": "What you keep after transport and other expenses",
+      "quantity": "Quantity (quintals)",
+      "rate": "Transport (₹ per quintal per km)",
+      "other": "Other expenses (₹ per quintal)",
+      "maxAge": "Ignore prices older than (days)",
+      "distance": "Distance (km)",
+      "distanceFor": "Distance to {{market}} in km",
+      "price": "Price",
+      "transport": "Transport",
+      "net": "You keep",
+      "noDistance": "Enter distance",
+      "stale": "Price is old",
+      "run": "Calculate",
+      "hint": "Markets without a distance are not ranked.",
+      "best": "Best net return: {{market}}.",
+      "margin": "You keep {{amount}} more than at {{next}}.",
+      "noBest": "No market could be ranked. Enter distances and make sure prices are recent.",
+      "highestNotBest": "{{market}} has the highest price but you would keep {{amount}} less after costs.",
+      "missing": "Not ranked (no distance): {{markets}}.",
+      "formula": "You keep = price × quantity − transport (distance × rate × quantity) − other expenses.",
+      "reasons": {
+        "no_recent_price": "No recent price",
+        "variety_not_reported": "Variety not reported"
+      },
+      "beforeTransport": "before transport",
+      "auto": {
+        "fromDevice": "Distances are estimated from your current location.",
+        "fromPlace": "Distances are estimated from {{place}} (your location in the top bar).",
+        "noOrigin": "Choose your location in the top bar, or use your current location, to fill in distances automatically.",
+        "finding": "finding distances…",
+        "useDevice": "Use my current location",
+        "asking": "Getting location…",
+        "denied": "Location permission was refused. Allow it in the browser, or choose your location in the top bar.",
+        "unavailable": "Your device location is not available. Choose your location in the top bar instead.",
+        "yours": "your distance",
+        "estMandi": "≈ estimated road km",
+        "estDistrict": "≈ estimated (district centre)",
+        "method": "Automatic distances are estimates: straight-line distance × {{factor}} for roads. Mandis without a known location are measured from their district centre (post offices in the official India Pincode Directory). Type a distance to use your own.",
+        "reasons": {
+          "no_coordinates": "Location unknown — enter distance",
+          "same_district": "Same district — enter distance",
+          "unknown_mandi": "Not in the directory — enter distance"
+        }
+      }
+    },
+    "forecast": {
+      "title": "7-day forecast",
+      "subtitle": "Based on this mandi's past prices",
+      "basis": "Variety {{variety}} · {{days}} days of history ({{filled}} gaps filled) · last report {{date}}."
+    },
+    "byState": {
+      "title": "{{crop}}: prices across states",
+      "subtitle": "Bar: middle (median) mandi price in each state's latest reports. Line: lowest to highest mandi. Unusual prices are left out.",
+      "median": "Median price",
+      "range": "Lowest – highest",
+      "mandis": "{{count}} mandis"
+    }
+  },
+  "map": {
+    "title": "India market map",
+    "subtitle": "{{withData}} of {{total}} states and union territories have stored records.",
+    "stateTooltip": "{{markets}} mandis · {{districts}} districts in records",
+    "capitalNote": "Marker placed at the capital ({{capital}}) as a state summary",
+    "legend": {
+      "state": "State summary (size = mandis)",
+      "noData": "State without records",
+      "mandi": "Mandi with known location"
+    },
+    "coordsNote": "Only mandis with known coordinates are drawn. Others are listed below; no positions are guessed.",
+    "precision": {
+      "town_centre_approx": "Location: town centre (approximate)",
+      "exact": "Location: exact",
+      "unknown": "Location precision unknown"
+    },
+    "directory": "Mandi directory",
+    "directoryIn": "Mandis in {{state}}",
+    "directorySubtitle": "Built from the markets that appear in the stored records.",
+    "searchLabel": "Search mandis",
+    "searchPlaceholder": "Mandi or district name",
+    "records": "Records",
+    "lastReported": "Last report",
+    "actions": "Actions",
+    "viewPrices": "Prices",
+    "setMine": "Set as my mandi",
+    "more": "Showing {{shown}} of {{total}}. Search to narrow."
+  },
+  "sources": {
+    "names": {
+      "ogd_current": "Agmarknet daily prices (data.gov.in)",
+      "ogd_variety": "Variety-wise daily prices (data.gov.in)",
+      "csv_upload": "Imported Agmarknet report",
+      "enam": "e-NAM",
+      "synthetic": "Demo data (generated)"
+    },
+    "about": {
+      "ogd_current": "Daily min, max and modal prices reported by APMC mandis across India, published by the Government of India on data.gov.in. No arrival quantities.",
+      "ogd_variety": "Daily prices by variety and grade for each mandi, published on data.gov.in. No arrival quantities.",
+      "csv_upload": "Upload a report downloaded from agmarknet.gov.in. Reports with an Arrivals column add supply data.",
+      "enam": "e-NAM does not publish a documented public API, so it is not connected. Its data is not used."
+    },
+    "configured": "Connected",
+    "needsKey": "Needs API key",
+    "manual": "Manual upload",
+    "notIntegrated": "Not integrated",
+    "arrivals": "Includes arrival quantities",
+    "lastSuccess": "Last successful refresh: {{when}}",
+    "neverSynced": "Never refreshed",
+    "runningNow": "Refreshing in the background: {{count}} records received so far. This page updates by itself.",
+    "staleWarning": "The latest refresh failed or the data is old. Showing stored data last reported {{date}}.",
+    "lastError": "Last error",
+    "syncNow": "Refresh now",
+    "forceSync": "Refresh even if recent",
+    "syncing": "Refreshing…",
+    "syncResult": "Fetched {{fetched}}: {{inserted}} new, {{updated}} updated, {{duplicates}} unchanged, {{rejected}} rejected.",
+    "recordsTotal": "Stored records",
+    "schedulerOn": "Automatic refresh every {{minutes}} minutes.",
+    "schedulerOff": "Automatic refresh is off (no API key or interval set to 0).",
+    "run": {
+      "success": "Success",
+      "partial": "Partial",
+      "failed": "Failed",
+      "running": "Running",
+      "skipped": "Skipped"
+    },
+    "trigger": {
+      "manual": "Manual",
+      "scheduled": "Scheduled",
+      "import": "Import"
+    },
+    "key": {
+      "title": "Connect the official data.gov.in source",
+      "step1": "Sign up free at data.gov.in and open “My Account”.",
+      "step2": "Copy your API key.",
+      "step3": "In backend/.env add:",
+      "step4": "Restart the server, then press “Refresh now”.",
+      "note": "The key stays on the server. It is never sent to the browser."
+    },
+    "import": {
+      "title": "Import an Agmarknet report",
+      "subtitle": "CSV with state, district, market, commodity, variety, date and prices",
+      "file": "CSV file",
+      "kind": "What is this data?",
+      "kindObserved": "Real reported prices",
+      "kindSynthetic": "Demo / test data",
+      "unit": "Price unit in the file",
+      "perKg": "₹ / kg (converted to quintal)",
+      "note": "Where did this file come from?",
+      "notePlaceholder": "e.g. agmarknet.gov.in report, Tomato, Karnataka, Jan–Mar 2026",
+      "columns": "Required columns: State, District, Market, Commodity, Variety, Arrival Date, Min/Max/Modal Price. Optional: Grade, Arrivals (with unit in the header, e.g. “Arrivals (Tonnes)”). Duplicates are skipped.",
+      "submit": "Import",
+      "result": "{{inserted}} new, {{updated}} updated, {{duplicates}} duplicates, {{rejected}} rejected; {{arrivals}} rows with arrivals.",
+      "unmatched": "Not in the crop list (stored, not analysed): {{list}}."
+    },
+    "demo": {
+      "title": "Demo data",
+      "subtitle": "For trying the app without a key",
+      "description": "Generates clearly labelled demo records for a few real mandis. They are never shown as real prices and can be deleted at any time.",
+      "load": "Load demo data",
+      "delete": "Delete demo data",
+      "confirmDelete": "Delete all demo records?",
+      "loaded": "{{count}} demo records added.",
+      "deleted": "{{count}} demo records deleted."
+    },
+    "log": {
+      "title": "Refresh and import log",
+      "subtitle": "Every refresh and import, with counts and errors",
+      "empty": "Nothing has been refreshed or imported yet.",
+      "started": "Started",
+      "source": "Source",
+      "status": "Result",
+      "fetched": "Fetched",
+      "inserted": "New",
+      "updated": "Updated",
+      "duplicates": "Unchanged",
+      "rejected": "Rejected",
+      "error": "Error"
+    },
+    "history": {
+      "title": "Load price history",
+      "subtitle": "Past daily prices for one crop in one state from the official variety-wise Agmarknet dataset on data.gov.in. Needed for forecasts, alerts and What-if.",
+      "chooseState": "Choose a state",
+      "load": "Load history",
+      "loading": "Loading history…",
+      "wait": "This can take several minutes for a big crop and state. Keep this page open.",
+      "none": "data.gov.in returned no records for this crop and state. The crop may be traded under another name there, or not reported in this state."
+    }
+  },
+  "marketStatus": {
+    "surplus": "Too much supply",
+    "shortage": "Too little supply",
+    "balanced": "Balanced",
+    "unknown": "Not enough data"
+  }
+}

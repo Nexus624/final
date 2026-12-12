@@ -1,0 +1,445 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * Agri Intelligence design system — white glass.
+ *
+ * Layers (back → front):
+ *   1. White page with a few soft, blurred pastel colour fields (fixed).
+ *   2. Frosted white glass panels (.glass) for content: dark text, high contrast.
+ *   3. Navigation chrome (.glass-dark — kept name) is a lighter frosted white glass.
+ *
+ * Data-provenance colours are tokens so every chart/table uses the same meaning:
+ *   observed → slate · forecast → emerald · simulated → amber · synthetic → violet
+ */
+:root {
+  --radius: 0.875rem;
+
+  /* page layer (white) */
+  --background: oklch(0.99 0.003 150);
+  --foreground: oklch(0.22 0.02 160);
+
+  /* glass content panels */
+  --card: oklch(1 0 0 / 0.62);
+  --card-foreground: oklch(0.24 0.02 160);
+  --popover: oklch(1 0 0 / 0.96);
+  --popover-foreground: oklch(0.24 0.02 160);
+
+  --primary: oklch(0.55 0.15 152); /* emerald */
+  --primary-foreground: oklch(0.99 0.01 150);
+  --secondary: oklch(0.95 0.03 145);
+  --secondary-foreground: oklch(0.32 0.08 152);
+  --muted: oklch(0.96 0.008 150);
+  --muted-foreground: oklch(0.47 0.02 160);
+  --accent: oklch(0.94 0.04 145);
+  --accent-foreground: oklch(0.3 0.08 152);
+  --destructive: oklch(0.56 0.2 27);
+  --border: oklch(0.9 0.012 150);
+  --input: oklch(0.86 0.02 150);
+  --ring: oklch(0.62 0.15 152);
+
+  --sun: oklch(0.85 0.15 85);
+  --sun-foreground: oklch(0.3 0.06 70);
+  --success: oklch(0.6 0.15 150);
+  --warning: oklch(0.78 0.15 75);
+  --info: oklch(0.6 0.12 240);
+
+  --data-observed: oklch(0.42 0.03 250);
+  --data-forecast: oklch(0.58 0.15 150);
+  --data-simulated: oklch(0.72 0.16 65);
+  --data-synthetic: oklch(0.52 0.18 300);
+
+  /* navigation chrome (light frosted glass) */
+  --sidebar: oklch(1 0 0 / 0.55);
+  --sidebar-foreground: oklch(0.3 0.02 160);
+  --sidebar-muted: oklch(0.52 0.02 160);
+  --sidebar-primary: oklch(0.55 0.15 152);
+  --sidebar-primary-foreground: oklch(0.99 0.01 150);
+  --sidebar-accent: oklch(0.55 0.15 152 / 0.09);
+  --sidebar-accent-foreground: oklch(0.3 0.08 152);
+  --sidebar-border: oklch(0.9 0.012 150 / 0.8);
+
+  --shadow-glass: 0 8px 32px -12px oklch(0.35 0.05 160 / 0.18), 0 1px 2px oklch(0.35 0.05 160 / 0.06);
+}
+
+@theme inline {
+  /* Inter for Latin text; Indian scripts fall through to the bundled Noto Sans fonts
+     (Kannada, Devanagari for Hindi/Marathi, Telugu, Tamil, Malayalam), then system fonts. */
+  --font-sans: "Inter Variable", "Noto Sans Kannada Variable", "Noto Sans Devanagari Variable", "Noto Sans Telugu Variable", "Noto Sans Tamil Variable", "Noto Sans Malayalam Variable", "Noto Sans Kannada", "Nirmala UI", "Tunga",
+    ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --radius-sm: calc(var(--radius) - 6px);
+  --radius-md: calc(var(--radius) - 3px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 6px);
+  --radius-2xl: calc(var(--radius) + 12px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-sun: var(--sun);
+  --color-sun-foreground: var(--sun-foreground);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-info: var(--info);
+  --color-data-observed: var(--data-observed);
+  --color-data-forecast: var(--data-forecast);
+  --color-data-simulated: var(--data-simulated);
+  --color-data-synthetic: var(--data-synthetic);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-muted: var(--sidebar-muted);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+}
+
+/* Frosted white glass for content panels. */
+@utility glass {
+  background-color: var(--card);
+  color: var(--card-foreground);
+  border: 1px solid oklch(1 0 0 / 0.85);
+  box-shadow: var(--shadow-glass), inset 0 1px 0 oklch(1 0 0 / 0.9);
+  backdrop-filter: blur(22px) saturate(1.6);
+  -webkit-backdrop-filter: blur(22px) saturate(1.6);
+}
+
+/* Lighter frosted glass for navigation (sidebar, top bar, small chips on the page). */
+@utility glass-dark {
+  background-color: var(--sidebar);
+  color: var(--sidebar-foreground);
+  border-color: var(--sidebar-border);
+  backdrop-filter: blur(24px) saturate(1.6);
+  -webkit-backdrop-filter: blur(24px) saturate(1.6);
+}
+
+@layer base {
+  /* Grid items may shrink below their content (wide tables scroll instead of widening the page). */
+  .grid > * {
+    min-width: 0;
+  }
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    /* 17px base: larger, easier-to-read text for farmers on phones */
+    font-size: 106.25%;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "cv11", "ss01";
+  }
+  /* Kannada script has tall vowel signs — give lines more room so nothing clips. */
+  :lang(kn) body {
+    line-height: 1.65;
+  }
+  :lang(kn) h1,
+  :lang(kn) h2,
+  :lang(kn) h3 {
+    line-height: 1.4;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Printed reports: plain white paper, dark text, no shadows or blur, tables at full width. */
+@media print {
+  @page {
+    margin: 12mm;
+  }
+  html {
+    font-size: 10.5pt;
+  }
+  body {
+    background: #fff !important;
+    color: #0f172a !important;
+  }
+  .glass,
+  .glass-dark {
+    background: #fff !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    border-color: #cbd5e1 !important;
+  }
+  .text-white,
+  .text-white\/80 {
+    color: #0f172a !important;
+  }
+  .overflow-x-auto,
+  .overflow-auto {
+    overflow: visible !important;
+    max-height: none !important;
+  }
+  table {
+    font-size: 9pt;
+  }
+  tr,
+  section {
+    break-inside: avoid;
+  }
+}
+
+/* ---- Printed report (Reports page): a quiet document layout, not a print of the screen. ---- */
+.print-report {
+  display: none;
+}
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm 14mm 16mm;
+    @bottom-left {
+      content: "Agri Intelligence";
+      font: 600 7pt/1 system-ui, sans-serif;
+      letter-spacing: 0.12em;
+      color: #94a3b8;
+    }
+    @bottom-right {
+      content: counter(page) " / " counter(pages);
+      font: 7.5pt/1 system-ui, sans-serif;
+      color: #94a3b8;
+    }
+  }
+  body:has(.print-report) > #root {
+    display: none !important;
+  }
+  body:has(.print-report) {
+    background: #fff !important;
+  }
+  .print-report {
+    display: block;
+    color: #1e293b;
+    font-size: 9.5pt;
+    line-height: 1.45;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .pr-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 8pt;
+    border-bottom: 0.75pt solid #e2e8f0;
+  }
+  .pr-brand {
+    display: flex;
+    align-items: center;
+    gap: 6pt;
+    font-size: 7.5pt;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    color: #0f7a55;
+  }
+  .pr-mark {
+    width: 9pt;
+    height: 9pt;
+    border-radius: 0 50% 0 50%;
+    background: #0f7a55;
+  }
+  .pr-meta {
+    font-size: 8pt;
+    color: #64748b;
+  }
+  .pr-kicker {
+    margin-top: 18pt;
+    font-size: 7.5pt;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #64748b;
+  }
+  .pr-title {
+    margin-top: 2pt;
+    font-size: 24pt;
+    line-height: 1.1;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: #0f172a;
+  }
+  .pr-sub {
+    margin-top: 3pt;
+    font-size: 10pt;
+    color: #475569;
+  }
+  .pr-warn {
+    margin-top: 6pt;
+    padding: 4pt 7pt;
+    border-left: 2pt solid #7c3aed;
+    font-size: 8.5pt;
+    color: #4c1d95;
+  }
+  .pr-kpis {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8pt;
+    margin-top: 16pt;
+  }
+  .pr-kpi {
+    padding: 8pt 10pt;
+    border: 0.75pt solid #e2e8f0;
+    border-radius: 6pt;
+  }
+  .pr-kpi-accent {
+    border-color: #0f7a55;
+    box-shadow: inset 0 2pt 0 #0f7a55;
+  }
+  .pr-kpi-label {
+    font-size: 7pt;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #64748b;
+  }
+  .pr-kpi-value {
+    margin-top: 3pt;
+    font-size: 15pt;
+    font-weight: 700;
+    color: #0f172a;
+    font-variant-numeric: tabular-nums;
+  }
+  .pr-kpi-note {
+    margin-top: 1pt;
+    font-size: 7.5pt;
+    color: #64748b;
+  }
+  .print-report section.pr-block {
+    margin-top: 18pt;
+    break-inside: auto;
+  }
+  .pr-h2 {
+    break-after: avoid;
+  }
+  .pr-h2 {
+    margin-bottom: 6pt;
+    padding-bottom: 4pt;
+    border-bottom: 0.75pt solid #e2e8f0;
+    font-size: 10.5pt;
+    font-weight: 700;
+    color: #0f172a;
+  }
+  .pr-chart {
+    width: 100%;
+    height: auto;
+    break-inside: avoid;
+  }
+  .pr-label {
+    font-size: 9px;
+    fill: #334155;
+  }
+  .pr-value {
+    font-size: 9px;
+    font-weight: 600;
+    fill: #0f172a;
+  }
+  .pr-axis {
+    font-size: 8px;
+    fill: #94a3b8;
+  }
+  .pr-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 8.5pt;
+    font-variant-numeric: tabular-nums;
+  }
+  .pr-table thead {
+    display: table-header-group;
+  }
+  .pr-table th {
+    padding: 4pt 6pt;
+    border-bottom: 1pt solid #0f172a;
+    text-align: left;
+    font-size: 7pt;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #475569;
+  }
+  .pr-table td {
+    padding: 4pt 6pt;
+    border-bottom: 0.5pt solid #eef2f0;
+    vertical-align: top;
+  }
+  .pr-table tr {
+    break-inside: avoid;
+  }
+  .pr-table .n {
+    text-align: right;
+    white-space: nowrap;
+  }
+  .pr-table .strong {
+    font-weight: 700;
+    color: #0f172a;
+  }
+  .pr-muted {
+    color: #64748b;
+    font-weight: 400;
+  }
+  .pr-flag {
+    color: #b45309;
+    font-weight: 700;
+  }
+  .pr-note {
+    margin-top: 5pt;
+    font-size: 7.5pt;
+    color: #64748b;
+  }
+  .pr-alerts {
+    list-style: none;
+    padding: 0;
+  }
+  .pr-alerts li {
+    display: flex;
+    gap: 8pt;
+    padding: 5pt 0;
+    border-bottom: 0.5pt solid #eef2f0;
+    break-inside: avoid;
+  }
+  .pr-sev {
+    flex: none;
+    width: 42pt;
+    font-size: 7pt;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .pr-sev-high {
+    color: #b91c1c;
+  }
+  .pr-sev-medium {
+    color: #b45309;
+  }
+  .pr-sev-low {
+    color: #475569;
+  }
+  .pr-foot {
+    margin-top: 20pt;
+    padding-top: 6pt;
+    border-top: 0.75pt solid #e2e8f0;
+    font-size: 7.5pt;
+    color: #64748b;
+  }
+}

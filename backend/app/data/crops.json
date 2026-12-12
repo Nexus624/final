@@ -1,0 +1,2662 @@
+{
+ "_note": "Crop master seed. Regional names reviewed for common usage; empty languages fall back to English. Varieties are not listed here: they come from official market records. Edit the 'crops' table to add crops.",
+ "categories": [
+  "cereals",
+  "pulses",
+  "oilseeds",
+  "vegetables",
+  "fruits",
+  "spices",
+  "commercial"
+ ],
+ "crops": [
+  {
+   "id": "paddy",
+   "category": "cereals",
+   "shelf_life_days": 365,
+   "seasons": [
+    "kharif",
+    "rabi"
+   ],
+   "aliases": [
+    "paddy",
+    "paddy(dhan)(common)",
+    "paddy(dhan)(basmati)",
+    "rice",
+    "dhan",
+    "paddy dhan"
+   ],
+   "names": {
+    "en": "Rice / Paddy",
+    "kn": "ಭತ್ತ",
+    "hi": "धान",
+    "mr": "भात",
+    "te": "వరి",
+    "ta": "நெல்",
+    "ml": "നെല്ല്"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "wheat",
+   "category": "cereals",
+   "shelf_life_days": 365,
+   "seasons": [
+    "rabi"
+   ],
+   "aliases": [
+    "wheat",
+    "wheat atta"
+   ],
+   "names": {
+    "en": "Wheat",
+    "kn": "ಗೋಧಿ",
+    "hi": "गेहूँ",
+    "mr": "गहू",
+    "te": "గోధుమ",
+    "ta": "கோதுமை",
+    "ml": "ഗോതമ്പ്"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "maize",
+   "category": "cereals",
+   "shelf_life_days": 240,
+   "seasons": [
+    "kharif",
+    "rabi"
+   ],
+   "aliases": [
+    "maize",
+    "makka",
+    "corn"
+   ],
+   "names": {
+    "en": "Maize",
+    "kn": "ಮೆಕ್ಕೆಜೋಳ",
+    "hi": "मक्का",
+    "mr": "मका",
+    "te": "మొక్కజొన్న",
+    "ta": "மக்காச்சோளம்",
+    "ml": "ചോളം"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "jowar",
+   "category": "cereals",
+   "shelf_life_days": 365,
+   "seasons": [
+    "kharif",
+    "rabi"
+   ],
+   "aliases": [
+    "jowar",
+    "jowar(sorghum)",
+    "sorghum",
+    "cholam"
+   ],
+   "names": {
+    "en": "Jowar",
+    "kn": "ಜೋಳ",
+    "hi": "ज्वार",
+    "mr": "ज्वारी",
+    "te": "జొన్న",
+    "ta": "சோளம்",
+    "ml": "മണിച്ചോളം"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "bajra",
+   "category": "cereals",
+   "shelf_life_days": 240,
+   "seasons": [
+    "kharif"
+   ],
+   "aliases": [
+    "bajra",
+    "bajra(pearl millet/cumbu)",
+    "pearl millet",
+    "cumbu"
+   ],
+   "names": {
+    "en": "Bajra",
+    "kn": "ಸಜ್ಜೆ",
+    "hi": "बाजरा",
+    "mr": "बाजरी",
+    "te": "సజ్జ",
+    "ta": "கம்பு",
+    "ml": "കമ്പ്"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "ragi",
+   "category": "cereals",
+   "shelf_life_days": 365,
+   "seasons": [
+    "kharif"
+   ],
+   "aliases": [
+    "ragi",
+    "ragi (finger millet)",
+    "finger millet",
+    "nachni"
+   ],
+   "names": {
+    "en": "Ragi",
+    "kn": "ರಾಗಿ",
+    "hi": "रागी",
+    "mr": "नाचणी",
+    "te": "రాగి",
+    "ta": "கேழ்வரகு",
+    "ml": "റാഗി"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "barley",
+   "category": "cereals",
+   "shelf_life_days": 365,
+   "seasons": [
+    "rabi"
+   ],
+   "aliases": [
+    "barley",
+    "barley (jau)",
+    "jau"
+   ],
+   "names": {
+    "en": "Barley",
+    "kn": "ಬಾರ್ಲಿ",
+    "hi": "जौ",
+    "mr": "सातू",
+    "te": "బార్లీ",
+    "ta": "வாற்கோதுமை",
+    "ml": "ബാർലി"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "foxtail_millet",
+   "category": "cereals",
+   "shelf_life_days": 365,
+   "seasons": [
+    "kharif"
+   ],
+   "aliases": [
+    "foxtail millet",
+    "foxtail millet(navane)",
+    "navane",
+    "kangni"
+   ],
+   "names": {
+    "en": "Foxtail Millet",
+    "kn": "ನವಣೆ",
+    "hi": "कंगनी",
+    "mr": "राळा",
+    "te": "కొర్ర",
+    "ta": "தினை",
+    "ml": "തിന"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "little_millet",
+   "category": "cereals",
+   "shelf_life_days": 365,
+   "seasons": [
+    "kharif"
+   ],
+   "aliases": [
+    "little millet",
+    "samai",
+    "kutki"
+   ],
+   "names": {
+    "en": "Little Millet",
+    "kn": "ಸಾಮೆ",
+    "hi": "कुटकी",
+    "te": "సామ",
+    "ta": "சாமை",
+    "ml": "ചാമ"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "kodo_millet",
+   "category": "cereals",
+   "shelf_life_days": 365,
+   "seasons": [
+    "kharif"
+   ],
+   "aliases": [
+    "kodo millet",
+    "kodo millet(varagu)",
+    "varagu",
+    "kodo"
+   ],
+   "names": {
+    "en": "Kodo Millet",
+    "kn": "ಹಾರಕ",
+    "hi": "कोदो",
+    "mr": "कोद्रा",
+    "te": "అరికె",
+    "ta": "வரகு",
+    "ml": "വരക്"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "barnyard_millet",
+   "category": "cereals",
+   "shelf_life_days": 365,
+   "seasons": [
+    "kharif"
+   ],
+   "aliases": [
+    "barnyard millet",
+    "sanwa",
+    "sawan"
+   ],
+   "names": {
+    "en": "Barnyard Millet",
+    "kn": "ಊದಲು",
+    "hi": "सांवा",
+    "te": "ఊదలు",
+    "ta": "குதிரைவாலி"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "proso_millet",
+   "category": "cereals",
+   "shelf_life_days": 365,
+   "seasons": [
+    "kharif"
+   ],
+   "aliases": [
+    "proso millet",
+    "cheena"
+   ],
+   "names": {
+    "en": "Proso Millet",
+    "kn": "ಬರಗು",
+    "hi": "चीना",
+    "te": "వరిగ",
+    "ta": "பனிவரகு"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "tur",
+   "category": "pulses",
+   "shelf_life_days": 365,
+   "seasons": [
+    "kharif"
+   ],
+   "aliases": [
+    "arhar (tur/red gram)(whole)",
+    "arhar",
+    "tur",
+    "toor",
+    "red gram",
+    "arhar dal(tur dal)",
+    "tur dal"
+   ],
+   "names": {
+    "en": "Tur / Arhar",
+    "kn": "ತೊಗರಿ",
+    "hi": "अरहर",
+    "mr": "तूर",
+    "te": "కంది",
+    "ta": "துவரை",
+    "ml": "തുവര"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "chana",
+   "category": "pulses",
+   "shelf_life_days": 365,
+   "seasons": [
+    "rabi"
+   ],
+   "aliases": [
+    "bengal gram(gram)(whole)",
+    "bengal gram",
+    "gram",
+    "chana",
+    "bengal gram dal (chana dal)"
+   ],
+   "names": {
+    "en": "Bengal Gram / Chana",
+    "kn": "ಕಡಲೆ",
+    "hi": "चना",
+    "mr": "हरभरा",
+    "te": "శనగ",
+    "ta": "கொண்டைக்கடலை",
+    "ml": "കടല"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "moong",
+   "category": "pulses",
+   "shelf_life_days": 365,
+   "seasons": [
+    "kharif",
+    "zaid"
+   ],
+   "aliases": [
+    "green gram (moong)(whole)",
+    "green gram",
+    "moong",
+    "green gram dal (moong dal)"
+   ],
+   "names": {
+    "en": "Green Gram / Moong",
+    "kn": "ಹೆಸರು",
+    "hi": "मूंग",
+    "mr": "मूग",
+    "te": "పెసర",
+    "ta": "பாசிப்பயறு",
+    "ml": "ചെറുപയർ"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "urad",
+   "category": "pulses",
+   "shelf_life_days": 365,
+   "seasons": [
+    "kharif"
+   ],
+   "aliases": [
+    "black gram (urd beans)(whole)",
+    "black gram",
+    "urad",
+    "urd",
+    "black gram dal (urd dal)"
+   ],
+   "names": {
+    "en": "Black Gram / Urad",
+    "kn": "ಉದ್ದು",
+    "hi": "उड़द",
+    "mr": "उडीद",
+    "te": "మినుము",
+    "ta": "உளுந்து",
+    "ml": "ഉഴുന്ന്"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "masoor",
+   "category": "pulses",
+   "shelf_life_days": 365,
+   "seasons": [
+    "rabi"
+   ],
+   "aliases": [
+    "lentil (masur)(whole)",
+    "lentil",
+    "masur",
+    "masoor",
+    "masur dal"
+   ],
+   "names": {
+    "en": "Masoor",
+    "kn": "ಮಸೂರ್",
+    "hi": "मसूर",
+    "mr": "मसूर",
+    "ta": "மைசூர் பருப்பு",
+    "ml": "മസൂർ"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "field_pea",
+   "category": "pulses",
+   "shelf_life_days": 365,
+   "seasons": [
+    "rabi"
+   ],
+   "aliases": [
+    "peas(dry)",
+    "field pea",
+    "dry peas",
+    "matar"
+   ],
+   "names": {
+    "en": "Field Pea",
+    "kn": "ಬಟಾಣಿ",
+    "hi": "मटर",
+    "mr": "वाटाणा",
+    "te": "బఠాణీ",
+    "ta": "பட்டாணி",
+    "ml": "പട്ടാണി"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "cowpea",
+   "category": "pulses",
+   "shelf_life_days": 365,
+   "seasons": [
+    "kharif"
+   ],
+   "aliases": [
+    "cowpea (lobia/karamani)",
+    "cowpea(veg)",
+    "cowpea",
+    "lobia",
+    "karamani"
+   ],
+   "names": {
+    "en": "Cowpea",
+    "kn": "ಅಲಸಂದೆ",
+    "hi": "लोबिया",
+    "mr": "चवळी",
+    "te": "బొబ్బర్లు",
+    "ta": "காராமணி",
+    "ml": "വൻപയർ"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "horse_gram",
+   "category": "pulses",
+   "shelf_life_days": 365,
+   "seasons": [
+    "rabi"
+   ],
+   "aliases": [
+    "kulthi(horse gram)",
+    "horse gram",
+    "kulthi",
+    "hurali"
+   ],
+   "names": {
+    "en": "Horse Gram",
+    "kn": "ಹುರುಳಿ",
+    "hi": "कुलथी",
+    "mr": "कुळीथ",
+    "te": "ఉలవలు",
+    "ta": "கொள்ளு",
+    "ml": "മുതിര"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "groundnut",
+   "category": "oilseeds",
+   "shelf_life_days": 180,
+   "seasons": [
+    "kharif",
+    "rabi"
+   ],
+   "aliases": [
+    "groundnut",
+    "groundnut pods (raw)",
+    "groundnut (split)",
+    "peanut"
+   ],
+   "names": {
+    "en": "Groundnut",
+    "kn": "ಶೇಂಗಾ",
+    "hi": "मूंगफली",
+    "mr": "भुईमूग",
+    "te": "వేరుశనగ",
+    "ta": "நிலக்கடலை",
+    "ml": "നിലക്കടല"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "soybean",
+   "category": "oilseeds",
+   "shelf_life_days": 240,
+   "seasons": [
+    "kharif"
+   ],
+   "aliases": [
+    "soyabean",
+    "soybean",
+    "soya bean"
+   ],
+   "names": {
+    "en": "Soybean",
+    "kn": "ಸೋಯಾಬೀನ್",
+    "hi": "सोयाबीन",
+    "mr": "सोयाबीन",
+    "te": "సోయాబీన్",
+    "ta": "சோயாபீன்ஸ்",
+    "ml": "സോയാബീൻ"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "mustard",
+   "category": "oilseeds",
+   "shelf_life_days": 365,
+   "seasons": [
+    "rabi"
+   ],
+   "aliases": [
+    "mustard",
+    "sarson",
+    "rai",
+    "mustard seed"
+   ],
+   "names": {
+    "en": "Mustard",
+    "kn": "ಸಾಸಿವೆ",
+    "hi": "सरसों",
+    "mr": "मोहरी",
+    "te": "ఆవాలు",
+    "ta": "கடுகு",
+    "ml": "കടുക്"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "rapeseed",
+   "category": "oilseeds",
+   "shelf_life_days": 365,
+   "seasons": [
+    "rabi"
+   ],
+   "aliases": [
+    "rapeseed",
+    "toria",
+    "rapeseed and mustard"
+   ],
+   "names": {
+    "en": "Rapeseed",
+    "hi": "तोरिया"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "sunflower",
+   "category": "oilseeds",
+   "shelf_life_days": 180,
+   "seasons": [
+    "kharif",
+    "rabi"
+   ],
+   "aliases": [
+    "sunflower",
+    "sunflower seed"
+   ],
+   "names": {
+    "en": "Sunflower",
+    "kn": "ಸೂರ್ಯಕಾಂತಿ",
+    "hi": "सूरजमुखी",
+    "mr": "सूर्यफूल",
+    "te": "పొద్దుతిరుగుడు",
+    "ta": "சூரியகாந்தி",
+    "ml": "സൂര്യകാന്തി"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "sesame",
+   "category": "oilseeds",
+   "shelf_life_days": 365,
+   "seasons": [
+    "kharif"
+   ],
+   "aliases": [
+    "sesamum(sesame",
+    "gingelly",
+    "til)",
+    "sesamum",
+    "sesame",
+    "gingelly",
+    "til"
+   ],
+   "names": {
+    "en": "Sesame",
+    "kn": "ಎಳ್ಳು",
+    "hi": "तिल",
+    "mr": "तीळ",
+    "te": "నువ్వులు",
+    "ta": "எள்",
+    "ml": "എള്ള്"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "castor",
+   "category": "oilseeds",
+   "shelf_life_days": 365,
+   "seasons": [
+    "kharif"
+   ],
+   "aliases": [
+    "castor seed",
+    "castor"
+   ],
+   "names": {
+    "en": "Castor",
+    "kn": "ಹರಳು",
+    "hi": "अरंडी",
+    "mr": "एरंडी",
+    "te": "ఆముదం",
+    "ta": "ஆமணக்கு",
+    "ml": "ആവണക്ക്"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "linseed",
+   "category": "oilseeds",
+   "shelf_life_days": 365,
+   "seasons": [
+    "rabi"
+   ],
+   "aliases": [
+    "linseed",
+    "alsi",
+    "flaxseed"
+   ],
+   "names": {
+    "en": "Linseed",
+    "kn": "ಅಗಸೆ",
+    "hi": "अलसी",
+    "mr": "जवस",
+    "te": "అవిసె",
+    "ta": "ஆளி விதை",
+    "ml": "ചെറുചണവിത്ത്"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "safflower",
+   "category": "oilseeds",
+   "shelf_life_days": 365,
+   "seasons": [
+    "rabi"
+   ],
+   "aliases": [
+    "safflower",
+    "kardi"
+   ],
+   "names": {
+    "en": "Safflower",
+    "kn": "ಕುಸುಬೆ",
+    "hi": "कुसुम",
+    "mr": "करडई",
+    "te": "కుసుమ",
+    "ta": "குசும்பா"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "niger_seed",
+   "category": "oilseeds",
+   "shelf_life_days": 365,
+   "seasons": [
+    "kharif"
+   ],
+   "aliases": [
+    "niger seed (ramtil)",
+    "niger seed",
+    "ramtil",
+    "niger"
+   ],
+   "names": {
+    "en": "Niger Seed",
+    "kn": "ಗುರೆಳ್ಳು",
+    "hi": "रामतिल",
+    "mr": "कारळे",
+    "te": "వెర్రి నువ్వులు",
+    "ta": "பேயெள்"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "tomato",
+   "category": "vegetables",
+   "shelf_life_days": 7,
+   "seasons": [
+    "year_round"
+   ],
+   "aliases": [
+    "tomato",
+    "tomatoes",
+    "tamatar",
+    "tomato hybrid",
+    "tomato local"
+   ],
+   "names": {
+    "en": "Tomato",
+    "kn": "ಟೊಮೇಟೊ",
+    "hi": "टमाटर",
+    "mr": "टोमॅटो",
+    "te": "టమాటా",
+    "ta": "தக்காளி",
+    "ml": "തക്കാളി"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "onion",
+   "category": "vegetables",
+   "shelf_life_days": 60,
+   "seasons": [
+    "kharif",
+    "rabi"
+   ],
+   "aliases": [
+    "onion",
+    "onions",
+    "big onion",
+    "small onion",
+    "onion red",
+    "red onion",
+    "pyaz"
+   ],
+   "names": {
+    "en": "Onion",
+    "kn": "ಈರುಳ್ಳಿ",
+    "hi": "प्याज़",
+    "mr": "कांदा",
+    "te": "ఉల్లిపాయ",
+    "ta": "வெங்காயம்",
+    "ml": "ഉള്ളി"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "potato",
+   "category": "vegetables",
+   "shelf_life_days": 90,
+   "seasons": [
+    "rabi"
+   ],
+   "aliases": [
+    "potato",
+    "aloo"
+   ],
+   "names": {
+    "en": "Potato",
+    "kn": "ಆಲೂಗಡ್ಡೆ",
+    "hi": "आलू",
+    "mr": "बटाटा",
+    "te": "బంగాళాదుంప",
+    "ta": "உருளைக்கிழங்கு",
+    "ml": "ഉരുളക്കിഴങ്ങ്"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "brinjal",
+   "category": "vegetables",
+   "shelf_life_days": 5,
+   "seasons": [
+    "year_round"
+   ],
+   "aliases": [
+    "brinjal",
+    "baingan",
+    "eggplant"
+   ],
+   "names": {
+    "en": "Brinjal",
+    "kn": "ಬದನೆಕಾಯಿ",
+    "hi": "बैंगन",
+    "mr": "वांगी",
+    "te": "వంకాయ",
+    "ta": "கத்தரிக்காய்",
+    "ml": "വഴുതനങ്ങ"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "cabbage",
+   "category": "vegetables",
+   "shelf_life_days": 10,
+   "seasons": [
+    "rabi"
+   ],
+   "aliases": [
+    "cabbage"
+   ],
+   "names": {
+    "en": "Cabbage",
+    "kn": "ಎಲೆಕೋಸು",
+    "hi": "पत्ता गोभी",
+    "mr": "कोबी",
+    "te": "క్యాబేజీ",
+    "ta": "முட்டைக்கோஸ்",
+    "ml": "കാബേജ്"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "cauliflower",
+   "category": "vegetables",
+   "shelf_life_days": 5,
+   "seasons": [
+    "rabi"
+   ],
+   "aliases": [
+    "cauliflower"
+   ],
+   "names": {
+    "en": "Cauliflower",
+    "kn": "ಹೂಕೋಸು",
+    "hi": "फूलगोभी",
+    "mr": "फ्लॉवर",
+    "te": "కాలీఫ్లవర్",
+    "ta": "காலிஃபிளவர்",
+    "ml": "കോളിഫ്ലവർ"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "green_chilli",
+   "category": "vegetables",
+   "shelf_life_days": 7,
+   "seasons": [
+    "year_round"
+   ],
+   "aliases": [
+    "green chilli",
+    "green chilly",
+    "chilly green"
+   ],
+   "names": {
+    "en": "Green Chilli",
+    "kn": "ಹಸಿಮೆಣಸಿನಕಾಯಿ",
+    "hi": "हरी मिर्च",
+    "mr": "हिरवी मिरची",
+    "te": "పచ్చిమిర్చి",
+    "ta": "பச்சை மிளகாய்",
+    "ml": "പച്ചമുളക്"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "capsicum",
+   "category": "vegetables",
+   "shelf_life_days": 7,
+   "seasons": [
+    "year_round"
+   ],
+   "aliases": [
+    "capsicum",
+    "shimla mirch"
+   ],
+   "names": {
+    "en": "Capsicum",
+    "kn": "ದಪ್ಪ ಮೆಣಸಿನಕಾಯಿ",
+    "hi": "शिमला मिर्च",
+    "mr": "ढोबळी मिरची",
+    "te": "క్యాప్సికం",
+    "ta": "குடைமிளகாய்",
+    "ml": "കാപ്സിക്കം"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "okra",
+   "category": "vegetables",
+   "shelf_life_days": 4,
+   "seasons": [
+    "kharif",
+    "zaid"
+   ],
+   "aliases": [
+    "bhindi(ladies finger)",
+    "bhindi",
+    "ladies finger",
+    "okra"
+   ],
+   "names": {
+    "en": "Okra",
+    "kn": "ಬೆಂಡೆಕಾಯಿ",
+    "hi": "भिंडी",
+    "mr": "भेंडी",
+    "te": "బెండకాయ",
+    "ta": "வெண்டைக்காய்",
+    "ml": "വെണ്ടയ്ക്ക"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "cucumber",
+   "category": "vegetables",
+   "shelf_life_days": 5,
+   "seasons": [
+    "zaid",
+    "kharif"
+   ],
+   "aliases": [
+    "cucumbar(kheera)",
+    "cucumber",
+    "kheera"
+   ],
+   "names": {
+    "en": "Cucumber",
+    "kn": "ಸೌತೆಕಾಯಿ",
+    "hi": "खीरा",
+    "mr": "काकडी",
+    "te": "దోసకాయ",
+    "ta": "வெள்ளரிக்காய்",
+    "ml": "വെള്ളരിക്ക"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "bottle_gourd",
+   "category": "vegetables",
+   "shelf_life_days": 7,
+   "seasons": [
+    "zaid",
+    "kharif"
+   ],
+   "aliases": [
+    "bottle gourd",
+    "lauki",
+    "ghiya"
+   ],
+   "names": {
+    "en": "Bottle Gourd",
+    "kn": "ಸೋರೆಕಾಯಿ",
+    "hi": "लौकी",
+    "mr": "दुधी भोपळा",
+    "te": "సొరకాయ",
+    "ta": "சுரைக்காய்",
+    "ml": "ചുരയ്ക്ക"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "bitter_gourd",
+   "category": "vegetables",
+   "shelf_life_days": 5,
+   "seasons": [
+    "zaid",
+    "kharif"
+   ],
+   "aliases": [
+    "bitter gourd",
+    "karela"
+   ],
+   "names": {
+    "en": "Bitter Gourd",
+    "kn": "ಹಾಗಲಕಾಯಿ",
+    "hi": "करेला",
+    "mr": "कारले",
+    "te": "కాకరకాయ",
+    "ta": "பாகற்காய்",
+    "ml": "പാവയ്ക്ക"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "ridge_gourd",
+   "category": "vegetables",
+   "shelf_life_days": 5,
+   "seasons": [
+    "zaid",
+    "kharif"
+   ],
+   "aliases": [
+    "ridgeguard(tori)",
+    "ridge gourd",
+    "tori",
+    "turai"
+   ],
+   "names": {
+    "en": "Ridge Gourd",
+    "kn": "ಹೀರೆಕಾಯಿ",
+    "hi": "तोरई",
+    "mr": "दोडका",
+    "te": "బీరకాయ",
+    "ta": "பீர்க்கங்காய்",
+    "ml": "പീച്ചിങ്ങ"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "pumpkin",
+   "category": "vegetables",
+   "shelf_life_days": 60,
+   "seasons": [
+    "zaid",
+    "kharif"
+   ],
+   "aliases": [
+    "pumpkin",
+    "kaddu"
+   ],
+   "names": {
+    "en": "Pumpkin",
+    "kn": "ಕುಂಬಳಕಾಯಿ",
+    "hi": "कद्दू",
+    "mr": "लाल भोपळा",
+    "te": "గుమ్మడికాయ",
+    "ta": "பூசணிக்காய்",
+    "ml": "മത്തങ്ങ"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "carrot",
+   "category": "vegetables",
+   "shelf_life_days": 14,
+   "seasons": [
+    "rabi"
+   ],
+   "aliases": [
+    "carrot"
+   ],
+   "names": {
+    "en": "Carrot",
+    "kn": "ಕ್ಯಾರೆಟ್",
+    "hi": "गाजर",
+    "mr": "गाजर",
+    "te": "క్యారెట్",
+    "ta": "கேரட்",
+    "ml": "കാരറ്റ്"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "radish",
+   "category": "vegetables",
+   "shelf_life_days": 5,
+   "seasons": [
+    "rabi"
+   ],
+   "aliases": [
+    "raddish",
+    "radish",
+    "mooli"
+   ],
+   "names": {
+    "en": "Radish",
+    "kn": "ಮೂಲಂಗಿ",
+    "hi": "मूली",
+    "mr": "मुळा",
+    "te": "ముల్లంగి",
+    "ta": "முள்ளங்கி",
+    "ml": "മുള്ളങ്കി"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "beans",
+   "category": "vegetables",
+   "shelf_life_days": 5,
+   "seasons": [
+    "year_round"
+   ],
+   "aliases": [
+    "beans",
+    "french beans (frasbean)",
+    "french beans"
+   ],
+   "names": {
+    "en": "Beans",
+    "kn": "ಹುರುಳಿಕಾಯಿ",
+    "hi": "सेम",
+    "mr": "फरसबी",
+    "te": "బీన్స్",
+    "ta": "பீன்ஸ்",
+    "ml": "ബീൻസ്"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "green_peas",
+   "category": "vegetables",
+   "shelf_life_days": 5,
+   "seasons": [
+    "rabi"
+   ],
+   "aliases": [
+    "peas wet",
+    "green peas",
+    "peas cod",
+    "peas(green)"
+   ],
+   "names": {
+    "en": "Peas (green)",
+    "kn": "ಹಸಿ ಬಟಾಣಿ",
+    "hi": "हरी मटर",
+    "mr": "हिरवा वाटाणा",
+    "te": "పచ్చి బఠాణీ",
+    "ta": "பச்சை பட்டாணி",
+    "ml": "പച്ചപ്പട്ടാണി"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "drumstick",
+   "category": "vegetables",
+   "shelf_life_days": 5,
+   "seasons": [
+    "year_round"
+   ],
+   "aliases": [
+    "drumstick",
+    "moringa"
+   ],
+   "names": {
+    "en": "Drumstick",
+    "kn": "ನುಗ್ಗೆಕಾಯಿ",
+    "hi": "सहजन",
+    "mr": "शेवगा",
+    "te": "మునగకాయ",
+    "ta": "முருங்கைக்காய்",
+    "ml": "മുരിങ്ങക്കായ"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "garlic",
+   "category": "vegetables",
+   "shelf_life_days": 120,
+   "seasons": [
+    "rabi"
+   ],
+   "aliases": [
+    "garlic",
+    "lahsun"
+   ],
+   "names": {
+    "en": "Garlic",
+    "kn": "ಬೆಳ್ಳುಳ್ಳಿ",
+    "hi": "लहसुन",
+    "mr": "लसूण",
+    "te": "వెల్లుల్లి",
+    "ta": "பூண்டு",
+    "ml": "വെളുത്തുള്ളി"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "ginger",
+   "category": "vegetables",
+   "shelf_life_days": 30,
+   "seasons": [
+    "kharif"
+   ],
+   "aliases": [
+    "ginger(green)",
+    "ginger",
+    "adrak"
+   ],
+   "names": {
+    "en": "Ginger",
+    "kn": "ಶುಂಠಿ",
+    "hi": "अदरक",
+    "mr": "आले",
+    "te": "అల్లం",
+    "ta": "இஞ்சி",
+    "ml": "ഇഞ്ചി"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "beetroot",
+   "category": "vegetables",
+   "shelf_life_days": 14,
+   "seasons": [
+    "rabi"
+   ],
+   "aliases": [
+    "beetroot",
+    "beet root"
+   ],
+   "names": {
+    "en": "Beetroot",
+    "kn": "ಬೀಟ್‌ರೂಟ್",
+    "hi": "चुकंदर",
+    "mr": "बीट",
+    "te": "బీట్‌రూట్",
+    "ta": "பீட்ரூட்",
+    "ml": "ബീറ്റ്റൂട്ട്"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "sweet_potato",
+   "category": "vegetables",
+   "shelf_life_days": 30,
+   "seasons": [
+    "kharif",
+    "rabi"
+   ],
+   "aliases": [
+    "sweet potato",
+    "shakarkand"
+   ],
+   "names": {
+    "en": "Sweet Potato",
+    "kn": "ಗೆಣಸು",
+    "hi": "शकरकंद",
+    "mr": "रताळे",
+    "te": "చిలగడదుంప",
+    "ta": "சர்க்கரைவள்ளிக்கிழங்கு",
+    "ml": "മധുരക്കിഴങ്ങ്"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "tapioca",
+   "category": "vegetables",
+   "shelf_life_days": 5,
+   "seasons": [
+    "year_round"
+   ],
+   "aliases": [
+    "tapioca",
+    "cassava"
+   ],
+   "names": {
+    "en": "Tapioca",
+    "kn": "ಮರಗೆಣಸು",
+    "hi": "कसावा",
+    "te": "కర్రపెండలం",
+    "ta": "மரவள்ளிக்கிழங்கு",
+    "ml": "കപ്പ"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "spinach",
+   "category": "vegetables",
+   "shelf_life_days": 2,
+   "seasons": [
+    "rabi"
+   ],
+   "aliases": [
+    "spinach",
+    "palak"
+   ],
+   "names": {
+    "en": "Spinach",
+    "kn": "ಪಾಲಕ್",
+    "hi": "पालक",
+    "mr": "पालक",
+    "te": "పాలకూర",
+    "ta": "பசலைக்கீரை",
+    "ml": "പാലക്ക്"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "fenugreek_leaves",
+   "category": "vegetables",
+   "shelf_life_days": 2,
+   "seasons": [
+    "rabi"
+   ],
+   "aliases": [
+    "methi(leaves)",
+    "methi leaves",
+    "fenugreek leaves"
+   ],
+   "names": {
+    "en": "Fenugreek Leaves",
+    "kn": "ಮೆಂತ್ಯ ಸೊಪ್ಪು",
+    "hi": "मेथी पत्ता",
+    "mr": "मेथीची भाजी",
+    "te": "మెంతి కూర",
+    "ta": "வெந்தயக் கீரை",
+    "ml": "ഉലുവ ഇല"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "coriander_leaves",
+   "category": "vegetables",
+   "shelf_life_days": 2,
+   "seasons": [
+    "year_round"
+   ],
+   "aliases": [
+    "coriander(leaves)",
+    "coriander leaves",
+    "green coriander"
+   ],
+   "names": {
+    "en": "Coriander Leaves",
+    "kn": "ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು",
+    "hi": "हरा धनिया",
+    "mr": "कोथिंबीर",
+    "te": "కొత్తిమీర",
+    "ta": "கொத்தமல்லி இலை",
+    "ml": "മല്ലിയില"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "mint",
+   "category": "vegetables",
+   "shelf_life_days": 2,
+   "seasons": [
+    "year_round"
+   ],
+   "aliases": [
+    "mint(pudina)",
+    "mint",
+    "pudina"
+   ],
+   "names": {
+    "en": "Mint",
+    "kn": "ಪುದೀನ",
+    "hi": "पुदीना",
+    "mr": "पुदिना",
+    "te": "పుదీనా",
+    "ta": "புதினா",
+    "ml": "പുതിന"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "amaranthus",
+   "category": "vegetables",
+   "shelf_life_days": 2,
+   "seasons": [
+    "year_round"
+   ],
+   "aliases": [
+    "amaranthus",
+    "chaulai"
+   ],
+   "names": {
+    "en": "Amaranthus",
+    "kn": "ದಂಟಿನ ಸೊಪ್ಪು",
+    "hi": "चौलाई",
+    "mr": "माठ",
+    "te": "తోటకూర",
+    "ta": "முளைக்கீரை",
+    "ml": "ചീര"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "cluster_beans",
+   "category": "vegetables",
+   "shelf_life_days": 5,
+   "seasons": [
+    "kharif"
+   ],
+   "aliases": [
+    "cluster beans",
+    "gawar"
+   ],
+   "names": {
+    "en": "Cluster Beans",
+    "kn": "ಗೋರಿಕಾಯಿ",
+    "hi": "ग्वार फली",
+    "mr": "गवार",
+    "te": "గోరుచిక్కుడు",
+    "ta": "கொத்தவரங்காய்",
+    "ml": "കൊത്തമര"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "ash_gourd",
+   "category": "vegetables",
+   "shelf_life_days": 30,
+   "seasons": [
+    "kharif"
+   ],
+   "aliases": [
+    "ashgourd",
+    "ash gourd",
+    "petha"
+   ],
+   "names": {
+    "en": "Ash Gourd",
+    "kn": "ಬೂದುಕುಂಬಳಕಾಯಿ",
+    "hi": "पेठा",
+    "mr": "कोहळा",
+    "te": "బూడిద గుమ్మడి",
+    "ta": "சாம்பல் பூசணி",
+    "ml": "കുമ്പളങ്ങ"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "snake_gourd",
+   "category": "vegetables",
+   "shelf_life_days": 5,
+   "seasons": [
+    "kharif"
+   ],
+   "aliases": [
+    "snakeguard",
+    "snake gourd"
+   ],
+   "names": {
+    "en": "Snake Gourd",
+    "kn": "ಪಡವಲಕಾಯಿ",
+    "hi": "चिचिंडा",
+    "mr": "पडवळ",
+    "te": "పొట్లకాయ",
+    "ta": "புடலங்காய்",
+    "ml": "പടവലങ്ങ"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "ivy_gourd",
+   "category": "vegetables",
+   "shelf_life_days": 5,
+   "seasons": [
+    "year_round"
+   ],
+   "aliases": [
+    "little gourd (kundru)",
+    "little gourd",
+    "kundru",
+    "tondli",
+    "ivy gourd",
+    "thondekai",
+    "tondekai"
+   ],
+   "names": {
+    "en": "Ivy Gourd",
+    "kn": "ತೊಂಡೆಕಾಯಿ",
+    "hi": "कुंदरू",
+    "mr": "तोंडली",
+    "te": "దొండకాయ",
+    "ta": "கோவைக்காய்",
+    "ml": "കോവയ്ക്ക"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "pointed_gourd",
+   "category": "vegetables",
+   "shelf_life_days": 5,
+   "seasons": [
+    "kharif"
+   ],
+   "aliases": [
+    "pointed gourd (parval)",
+    "pointed gourd",
+    "parval",
+    "parwal"
+   ],
+   "names": {
+    "en": "Pointed Gourd",
+    "hi": "परवल",
+    "mr": "परवर"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "sponge_gourd",
+   "category": "vegetables",
+   "shelf_life_days": 5,
+   "seasons": [
+    "kharif"
+   ],
+   "aliases": [
+    "sponge gourd",
+    "nenua"
+   ],
+   "names": {
+    "en": "Sponge Gourd",
+    "hi": "नेनुआ",
+    "mr": "घोसाळे"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "tinda",
+   "category": "vegetables",
+   "shelf_life_days": 5,
+   "seasons": [
+    "zaid"
+   ],
+   "aliases": [
+    "tinda",
+    "round gourd"
+   ],
+   "names": {
+    "en": "Tinda",
+    "hi": "टिंडा",
+    "mr": "ढेमसे"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "colocasia",
+   "category": "vegetables",
+   "shelf_life_days": 30,
+   "seasons": [
+    "kharif"
+   ],
+   "aliases": [
+    "colacasia",
+    "colocasia",
+    "arvi",
+    "taro"
+   ],
+   "names": {
+    "en": "Colocasia",
+    "kn": "ಕೆಸುವಿನ ಗಡ್ಡೆ",
+    "hi": "अरबी",
+    "mr": "अळू",
+    "te": "చామదుంప",
+    "ta": "சேப்பங்கிழங்கு",
+    "ml": "ചേമ്പ്"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "elephant_yam",
+   "category": "vegetables",
+   "shelf_life_days": 60,
+   "seasons": [
+    "kharif"
+   ],
+   "aliases": [
+    "elephant yam (suran)",
+    "elephant yam",
+    "suran",
+    "amphophalus",
+    "amorphophallus"
+   ],
+   "names": {
+    "en": "Elephant Yam",
+    "kn": "ಸುವರ್ಣಗಡ್ಡೆ",
+    "hi": "जिमीकंद",
+    "mr": "सुरण",
+    "te": "కంద",
+    "ta": "சேனைக்கிழங்கு",
+    "ml": "ചേന"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "knol_khol",
+   "category": "vegetables",
+   "shelf_life_days": 7,
+   "seasons": [
+    "rabi"
+   ],
+   "aliases": [
+    "knool khol",
+    "knol khol",
+    "kohlrabi"
+   ],
+   "names": {
+    "en": "Knol Khol",
+    "kn": "ನವಿಲುಕೋಸು",
+    "hi": "गांठ गोभी",
+    "mr": "नवलकोल",
+    "te": "నూల్ కోల్",
+    "ta": "நூல்கோல்"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "mushroom",
+   "category": "vegetables",
+   "shelf_life_days": 3,
+   "seasons": [
+    "year_round"
+   ],
+   "aliases": [
+    "mushrooms",
+    "mushroom",
+    "mashrooms"
+   ],
+   "names": {
+    "en": "Mushroom",
+    "kn": "ಅಣಬೆ",
+    "hi": "मशरूम",
+    "mr": "मशरूम",
+    "te": "పుట్టగొడుగులు",
+    "ta": "காளான்",
+    "ml": "കൂൺ"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "mango",
+   "category": "fruits",
+   "shelf_life_days": 7,
+   "seasons": [
+    "zaid"
+   ],
+   "aliases": [
+    "mango",
+    "mango (raw-ripe)",
+    "mango(raw)"
+   ],
+   "names": {
+    "en": "Mango",
+    "kn": "ಮಾವು",
+    "hi": "आम",
+    "mr": "आंबा",
+    "te": "మామిడి",
+    "ta": "மாம்பழம்",
+    "ml": "മാങ്ങ"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "banana",
+   "category": "fruits",
+   "shelf_life_days": 7,
+   "seasons": [
+    "year_round"
+   ],
+   "aliases": [
+    "banana",
+    "banana - green",
+    "banana(green)"
+   ],
+   "names": {
+    "en": "Banana",
+    "kn": "ಬಾಳೆಹಣ್ಣು",
+    "hi": "केला",
+    "mr": "केळी",
+    "te": "అరటి",
+    "ta": "வாழைப்பழம்",
+    "ml": "വാഴപ്പഴം"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "grapes",
+   "category": "fruits",
+   "shelf_life_days": 7,
+   "seasons": [
+    "rabi"
+   ],
+   "aliases": [
+    "grapes"
+   ],
+   "names": {
+    "en": "Grapes",
+    "kn": "ದ್ರಾಕ್ಷಿ",
+    "hi": "अंगूर",
+    "mr": "द्राक्षे",
+    "te": "ద్రాక్ష",
+    "ta": "திராட்சை",
+    "ml": "മുന്തിരി"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "apple",
+   "category": "fruits",
+   "shelf_life_days": 60,
+   "seasons": [
+    "kharif"
+   ],
+   "aliases": [
+    "apple"
+   ],
+   "names": {
+    "en": "Apple",
+    "kn": "ಸೇಬು",
+    "hi": "सेब",
+    "mr": "सफरचंद",
+    "te": "ఆపిల్",
+    "ta": "ஆப்பிள்",
+    "ml": "ആപ്പിൾ"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "orange",
+   "category": "fruits",
+   "shelf_life_days": 21,
+   "seasons": [
+    "rabi"
+   ],
+   "aliases": [
+    "orange",
+    "santra"
+   ],
+   "names": {
+    "en": "Orange",
+    "kn": "ಕಿತ್ತಳೆ",
+    "hi": "संतरा",
+    "mr": "संत्री",
+    "te": "నారింజ",
+    "ta": "ஆரஞ்சு",
+    "ml": "ഓറഞ്ച്"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "pomegranate",
+   "category": "fruits",
+   "shelf_life_days": 30,
+   "seasons": [
+    "year_round"
+   ],
+   "aliases": [
+    "pomegranate",
+    "anar"
+   ],
+   "names": {
+    "en": "Pomegranate",
+    "kn": "ದಾಳಿಂಬೆ",
+    "hi": "अनार",
+    "mr": "डाळिंब",
+    "te": "దానిమ్మ",
+    "ta": "மாதுளை",
+    "ml": "മാതളനാരങ്ങ"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "papaya",
+   "category": "fruits",
+   "shelf_life_days": 5,
+   "seasons": [
+    "year_round"
+   ],
+   "aliases": [
+    "papaya",
+    "papaya (raw)"
+   ],
+   "names": {
+    "en": "Papaya",
+    "kn": "ಪರಂಗಿ",
+    "hi": "पपीता",
+    "mr": "पपई",
+    "te": "బొప్పాయి",
+    "ta": "பப்பாளி",
+    "ml": "പപ്പായ"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "guava",
+   "category": "fruits",
+   "shelf_life_days": 5,
+   "seasons": [
+    "rabi"
+   ],
+   "aliases": [
+    "guava"
+   ],
+   "names": {
+    "en": "Guava",
+    "kn": "ಸೀಬೆ",
+    "hi": "अमरूद",
+    "mr": "पेरू",
+    "te": "జామ",
+    "ta": "கொய்யா",
+    "ml": "പേരയ്ക്ക"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "watermelon",
+   "category": "fruits",
+   "shelf_life_days": 14,
+   "seasons": [
+    "zaid"
+   ],
+   "aliases": [
+    "water melon",
+    "watermelon"
+   ],
+   "names": {
+    "en": "Watermelon",
+    "kn": "ಕಲ್ಲಂಗಡಿ",
+    "hi": "तरबूज",
+    "mr": "कलिंगड",
+    "te": "పుచ్చకాయ",
+    "ta": "தர்பூசணி",
+    "ml": "തണ്ണിമത്തൻ"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "muskmelon",
+   "category": "fruits",
+   "shelf_life_days": 7,
+   "seasons": [
+    "zaid"
+   ],
+   "aliases": [
+    "karbuja(musk melon)",
+    "musk melon",
+    "muskmelon",
+    "kharbuja"
+   ],
+   "names": {
+    "en": "Muskmelon",
+    "kn": "ಕರಬೂಜ",
+    "hi": "खरबूजा",
+    "mr": "खरबूज",
+    "te": "కర్బూజ",
+    "ta": "முலாம்பழம்",
+    "ml": "ഷമാം"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "pineapple",
+   "category": "fruits",
+   "shelf_life_days": 7,
+   "seasons": [
+    "year_round"
+   ],
+   "aliases": [
+    "pineapple"
+   ],
+   "names": {
+    "en": "Pineapple",
+    "kn": "ಅನಾನಸ್",
+    "hi": "अनानास",
+    "mr": "अननस",
+    "te": "అనాస",
+    "ta": "அன்னாசி",
+    "ml": "കൈതച്ചക്ക"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "sapota",
+   "category": "fruits",
+   "shelf_life_days": 5,
+   "seasons": [
+    "year_round"
+   ],
+   "aliases": [
+    "chikoos(sapota)",
+    "sapota",
+    "chikoo"
+   ],
+   "names": {
+    "en": "Sapota",
+    "kn": "ಸಪೋಟ",
+    "hi": "चीकू",
+    "mr": "चिक्कू",
+    "te": "సపోటా",
+    "ta": "சப்போட்டா",
+    "ml": "സപ്പോട്ട"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "lemon",
+   "category": "fruits",
+   "shelf_life_days": 14,
+   "seasons": [
+    "year_round"
+   ],
+   "aliases": [
+    "lemon",
+    "lime"
+   ],
+   "names": {
+    "en": "Lemon",
+    "kn": "ನಿಂಬೆಹಣ್ಣು",
+    "hi": "नींबू",
+    "mr": "लिंबू",
+    "te": "నిమ్మకాయ",
+    "ta": "எலுமிச்சை",
+    "ml": "ചെറുനാരങ്ങ"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "sweet_lime",
+   "category": "fruits",
+   "shelf_life_days": 21,
+   "seasons": [
+    "year_round"
+   ],
+   "aliases": [
+    "mousambi(sweet lime)",
+    "mousambi",
+    "sweet lime",
+    "mosambi"
+   ],
+   "names": {
+    "en": "Sweet Lime",
+    "kn": "ಮೂಸಂಬಿ",
+    "hi": "मौसमी",
+    "mr": "मोसंबी",
+    "te": "బత్తాయి",
+    "ta": "சாத்துக்குடி",
+    "ml": "മുസംബി"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "coconut",
+   "category": "fruits",
+   "shelf_life_days": 60,
+   "seasons": [
+    "year_round"
+   ],
+   "aliases": [
+    "coconut",
+    "coconut seed"
+   ],
+   "names": {
+    "en": "Coconut",
+    "kn": "ತೆಂಗಿನಕಾಯಿ",
+    "hi": "नारियल",
+    "mr": "नारळ",
+    "te": "కొబ్బరి",
+    "ta": "தேங்காய்",
+    "ml": "തേങ്ങ"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "jackfruit",
+   "category": "fruits",
+   "shelf_life_days": 5,
+   "seasons": [
+    "zaid"
+   ],
+   "aliases": [
+    "jack fruit",
+    "jackfruit"
+   ],
+   "names": {
+    "en": "Jackfruit",
+    "kn": "ಹಲಸು",
+    "hi": "कटहल",
+    "mr": "फणस",
+    "te": "పనస",
+    "ta": "பலாப்பழம்",
+    "ml": "ചക്ക"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "litchi",
+   "category": "fruits",
+   "shelf_life_days": 3,
+   "seasons": [
+    "zaid"
+   ],
+   "aliases": [
+    "litchi",
+    "lichi"
+   ],
+   "names": {
+    "en": "Litchi",
+    "kn": "ಲಿಚಿ",
+    "hi": "लीची",
+    "mr": "लिची",
+    "te": "లిచీ",
+    "ta": "லிச்சி",
+    "ml": "ലിച്ചി"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "strawberry",
+   "category": "fruits",
+   "shelf_life_days": 3,
+   "seasons": [
+    "rabi"
+   ],
+   "aliases": [
+    "strawberry"
+   ],
+   "names": {
+    "en": "Strawberry",
+    "kn": "ಸ್ಟ್ರಾಬೆರಿ",
+    "hi": "स्ट्रॉबेरी",
+    "mr": "स्ट्रॉबेरी",
+    "te": "స్ట్రాబెర్రీ",
+    "ta": "ஸ்ட்ராபெர்ரி",
+    "ml": "സ്ട്രോബെറി"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "custard_apple",
+   "category": "fruits",
+   "shelf_life_days": 4,
+   "seasons": [
+    "kharif"
+   ],
+   "aliases": [
+    "custard apple (sharifa)",
+    "custard apple",
+    "sitaphal",
+    "sharifa"
+   ],
+   "names": {
+    "en": "Custard Apple",
+    "kn": "ಸೀತಾಫಲ",
+    "hi": "शरीफा",
+    "mr": "सीताफळ",
+    "te": "సీతాఫలం",
+    "ta": "சீத்தாப்பழம்",
+    "ml": "ആത്തച്ചക്ക"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "pear",
+   "category": "fruits",
+   "shelf_life_days": 14,
+   "seasons": [
+    "kharif"
+   ],
+   "aliases": [
+    "pear(marasebu)",
+    "pear",
+    "nashpati"
+   ],
+   "names": {
+    "en": "Pear",
+    "kn": "ಮರಸೇಬು",
+    "hi": "नाशपाती",
+    "mr": "नासपती",
+    "te": "బేరి",
+    "ta": "பேரிக்காய்",
+    "ml": "സബർജല്ലി"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "plum",
+   "category": "fruits",
+   "shelf_life_days": 7,
+   "seasons": [
+    "zaid"
+   ],
+   "aliases": [
+    "plum",
+    "aloo bukhara"
+   ],
+   "names": {
+    "en": "Plum",
+    "hi": "आलूबुखारा",
+    "mr": "आलुबुखार"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "amla",
+   "category": "fruits",
+   "shelf_life_days": 10,
+   "seasons": [
+    "rabi"
+   ],
+   "aliases": [
+    "amla(nelli kai)",
+    "amla",
+    "nelli kai",
+    "indian gooseberry"
+   ],
+   "names": {
+    "en": "Amla",
+    "kn": "ನೆಲ್ಲಿಕಾಯಿ",
+    "hi": "आंवला",
+    "mr": "आवळा",
+    "te": "ఉసిరి",
+    "ta": "நெல்லிக்காய்",
+    "ml": "നെല്ലിക്ക"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "ber",
+   "category": "fruits",
+   "shelf_life_days": 7,
+   "seasons": [
+    "rabi"
+   ],
+   "aliases": [
+    "ber(zizyphus/borehannu)",
+    "ber",
+    "jujube",
+    "borehannu"
+   ],
+   "names": {
+    "en": "Ber",
+    "kn": "ಬೋರೆಹಣ್ಣು",
+    "hi": "बेर",
+    "mr": "बोर",
+    "te": "రేగు",
+    "ta": "இலந்தைப்பழம்",
+    "ml": "ഇലന്തപ്പഴം"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "kinnow",
+   "category": "fruits",
+   "shelf_life_days": 21,
+   "seasons": [
+    "rabi"
+   ],
+   "aliases": [
+    "kinnow"
+   ],
+   "names": {
+    "en": "Kinnow",
+    "hi": "किन्नू",
+    "mr": "किन्नो"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "turmeric",
+   "category": "spices",
+   "shelf_life_days": 365,
+   "seasons": [
+    "kharif"
+   ],
+   "aliases": [
+    "turmeric",
+    "turmeric (raw)",
+    "haldi"
+   ],
+   "names": {
+    "en": "Turmeric",
+    "kn": "ಅರಿಶಿನ",
+    "hi": "हल्दी",
+    "mr": "हळद",
+    "te": "పసుపు",
+    "ta": "மஞ்சள்",
+    "ml": "മഞ്ഞൾ"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "red_chilli",
+   "category": "spices",
+   "shelf_life_days": 365,
+   "seasons": [
+    "kharif",
+    "rabi"
+   ],
+   "aliases": [
+    "dry chillies",
+    "red chilli",
+    "dry chilli",
+    "chilli red",
+    "chili red"
+   ],
+   "names": {
+    "en": "Red Chilli (dry)",
+    "kn": "ಒಣ ಮೆಣಸಿನಕಾಯಿ",
+    "hi": "लाल मिर्च",
+    "mr": "लाल मिरची",
+    "te": "ఎండు మిర్చి",
+    "ta": "காய்ந்த மிளகாய்",
+    "ml": "ഉണക്കമുളക്"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "black_pepper",
+   "category": "spices",
+   "shelf_life_days": 365,
+   "seasons": [
+    "perennial"
+   ],
+   "aliases": [
+    "black pepper",
+    "pepper garbled",
+    "pepper ungarbled",
+    "pepper"
+   ],
+   "names": {
+    "en": "Black Pepper",
+    "kn": "ಕಾಳುಮೆಣಸು",
+    "hi": "काली मिर्च",
+    "mr": "काळी मिरी",
+    "te": "మిరియాలు",
+    "ta": "மிளகு",
+    "ml": "കുരുമുളക്"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "cardamom",
+   "category": "spices",
+   "shelf_life_days": 365,
+   "seasons": [
+    "perennial"
+   ],
+   "aliases": [
+    "cardamoms",
+    "cardamom",
+    "elaichi"
+   ],
+   "names": {
+    "en": "Cardamom",
+    "kn": "ಏಲಕ್ಕಿ",
+    "hi": "इलायची",
+    "mr": "वेलची",
+    "te": "యాలకులు",
+    "ta": "ஏலக்காய்",
+    "ml": "ഏലം"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "coriander",
+   "category": "spices",
+   "shelf_life_days": 365,
+   "seasons": [
+    "rabi"
+   ],
+   "aliases": [
+    "corriander seed",
+    "coriander seed",
+    "coriander",
+    "dhaniya"
+   ],
+   "names": {
+    "en": "Coriander (seed)",
+    "kn": "ಕೊತ್ತಂಬರಿ ಬೀಜ",
+    "hi": "धनिया",
+    "mr": "धणे",
+    "te": "ధనియాలు",
+    "ta": "கொத்தமல்லி விதை",
+    "ml": "മല്ലി"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "cumin",
+   "category": "spices",
+   "shelf_life_days": 365,
+   "seasons": [
+    "rabi"
+   ],
+   "aliases": [
+    "cummin seed(jeera)",
+    "cumin seed",
+    "cumin",
+    "jeera"
+   ],
+   "names": {
+    "en": "Cumin",
+    "kn": "ಜೀರಿಗೆ",
+    "hi": "जीरा",
+    "mr": "जिरे",
+    "te": "జీలకర్ర",
+    "ta": "சீரகம்",
+    "ml": "ജീരകം"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "fennel",
+   "category": "spices",
+   "shelf_life_days": 365,
+   "seasons": [
+    "rabi"
+   ],
+   "aliases": [
+    "fennel",
+    "soanf",
+    "saunf",
+    "fennel seed"
+   ],
+   "names": {
+    "en": "Fennel",
+    "kn": "ಸೋಂಪು",
+    "hi": "सौंफ",
+    "mr": "बडीशेप",
+    "te": "సోంపు",
+    "ta": "சோம்பு",
+    "ml": "പെരുഞ്ചീരകം"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "fenugreek",
+   "category": "spices",
+   "shelf_life_days": 365,
+   "seasons": [
+    "rabi"
+   ],
+   "aliases": [
+    "methi seeds",
+    "fenugreek seed",
+    "fenugreek",
+    "methi"
+   ],
+   "names": {
+    "en": "Fenugreek",
+    "kn": "ಮೆಂತ್ಯ",
+    "hi": "मेथी",
+    "mr": "मेथी",
+    "te": "మెంతులు",
+    "ta": "வெந்தயம்",
+    "ml": "ഉലുവ"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "clove",
+   "category": "spices",
+   "shelf_life_days": 365,
+   "seasons": [
+    "perennial"
+   ],
+   "aliases": [
+    "cloves",
+    "clove",
+    "laung"
+   ],
+   "names": {
+    "en": "Clove",
+    "kn": "ಲವಂಗ",
+    "hi": "लौंग",
+    "mr": "लवंग",
+    "te": "లవంగం",
+    "ta": "கிராம்பு",
+    "ml": "ഗ്രാമ്പൂ"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "nutmeg",
+   "category": "spices",
+   "shelf_life_days": 365,
+   "seasons": [
+    "perennial"
+   ],
+   "aliases": [
+    "nutmeg",
+    "jaiphal"
+   ],
+   "names": {
+    "en": "Nutmeg",
+    "kn": "ಜಾಯಿಕಾಯಿ",
+    "hi": "जायफल",
+    "mr": "जायफळ",
+    "te": "జాజికాయ",
+    "ta": "ஜாதிக்காய்",
+    "ml": "ജാതിക്ക"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "tamarind",
+   "category": "spices",
+   "shelf_life_days": 365,
+   "seasons": [
+    "rabi"
+   ],
+   "aliases": [
+    "tamarind fruit",
+    "tamarind",
+    "imli"
+   ],
+   "names": {
+    "en": "Tamarind",
+    "kn": "ಹುಣಸೆಹಣ್ಣು",
+    "hi": "इमली",
+    "mr": "चिंच",
+    "te": "చింతపండు",
+    "ta": "புளி",
+    "ml": "പുളി"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "cotton",
+   "category": "commercial",
+   "shelf_life_days": 365,
+   "seasons": [
+    "kharif"
+   ],
+   "aliases": [
+    "cotton",
+    "kapas",
+    "cotton seed"
+   ],
+   "names": {
+    "en": "Cotton",
+    "kn": "ಹತ್ತಿ",
+    "hi": "कपास",
+    "mr": "कापूस",
+    "te": "పత్తి",
+    "ta": "பருத்தி",
+    "ml": "പരുത്തി"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "sugarcane",
+   "category": "commercial",
+   "shelf_life_days": 3,
+   "seasons": [
+    "perennial"
+   ],
+   "aliases": [
+    "sugarcane",
+    "ganna"
+   ],
+   "names": {
+    "en": "Sugarcane",
+    "kn": "ಕಬ್ಬು",
+    "hi": "गन्ना",
+    "mr": "ऊस",
+    "te": "చెరకు",
+    "ta": "கரும்பு",
+    "ml": "കരിമ്പ്"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "tobacco",
+   "category": "commercial",
+   "shelf_life_days": 365,
+   "seasons": [
+    "rabi"
+   ],
+   "aliases": [
+    "tobacco"
+   ],
+   "names": {
+    "en": "Tobacco",
+    "kn": "ತಂಬಾಕು",
+    "hi": "तंबाकू",
+    "mr": "तंबाखू",
+    "te": "పొగాకు",
+    "ta": "புகையிலை",
+    "ml": "പുകയില"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "tea",
+   "category": "commercial",
+   "shelf_life_days": 365,
+   "seasons": [
+    "perennial"
+   ],
+   "aliases": [
+    "tea"
+   ],
+   "names": {
+    "en": "Tea",
+    "kn": "ಚಹಾ",
+    "hi": "चाय",
+    "mr": "चहा",
+    "te": "తేయాకు",
+    "ta": "தேயிலை",
+    "ml": "തേയില"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "coffee",
+   "category": "commercial",
+   "shelf_life_days": 365,
+   "seasons": [
+    "perennial"
+   ],
+   "aliases": [
+    "coffee"
+   ],
+   "names": {
+    "en": "Coffee",
+    "kn": "ಕಾಫಿ",
+    "hi": "कॉफ़ी",
+    "mr": "कॉफी",
+    "te": "కాఫీ",
+    "ta": "காபி",
+    "ml": "കാപ്പി"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "arecanut",
+   "category": "commercial",
+   "shelf_life_days": 365,
+   "seasons": [
+    "perennial"
+   ],
+   "aliases": [
+    "arecanut(betelnut/supari)",
+    "arecanut",
+    "betelnut",
+    "supari"
+   ],
+   "names": {
+    "en": "Arecanut",
+    "kn": "ಅಡಿಕೆ",
+    "hi": "सुपारी",
+    "mr": "सुपारी",
+    "te": "వక్క",
+    "ta": "பாக்கு",
+    "ml": "അടയ്ക്ക"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "jute",
+   "category": "commercial",
+   "shelf_life_days": 365,
+   "seasons": [
+    "kharif"
+   ],
+   "aliases": [
+    "jute",
+    "patsan"
+   ],
+   "names": {
+    "en": "Jute",
+    "kn": "ಸೆಣಬು",
+    "hi": "पटसन",
+    "mr": "ताग",
+    "te": "జనపనార",
+    "ta": "சணல்",
+    "ml": "ചണം"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "rubber",
+   "category": "commercial",
+   "shelf_life_days": 365,
+   "seasons": [
+    "perennial"
+   ],
+   "aliases": [
+    "rubber"
+   ],
+   "names": {
+    "en": "Rubber",
+    "kn": "ರಬ್ಬರ್",
+    "hi": "रबड़",
+    "mr": "रबर",
+    "te": "రబ్బరు",
+    "ta": "ரப்பர்",
+    "ml": "റബ്ബർ"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "cashew",
+   "category": "commercial",
+   "shelf_life_days": 365,
+   "seasons": [
+    "zaid"
+   ],
+   "aliases": [
+    "cashewnuts",
+    "cashew nut",
+    "cashew",
+    "kaju"
+   ],
+   "names": {
+    "en": "Cashew",
+    "kn": "ಗೋಡಂಬಿ",
+    "hi": "काजू",
+    "mr": "काजू",
+    "te": "జీడిపప్పు",
+    "ta": "முந்திரி",
+    "ml": "കശുവണ്ടി"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "betel_leaves",
+   "category": "commercial",
+   "shelf_life_days": 5,
+   "seasons": [
+    "year_round"
+   ],
+   "aliases": [
+    "betal leaves",
+    "betel leaves",
+    "paan"
+   ],
+   "names": {
+    "en": "Betel Leaves",
+    "kn": "ವೀಳ್ಯದೆಲೆ",
+    "hi": "पान",
+    "mr": "विड्याची पाने",
+    "te": "తమలపాకు",
+    "ta": "வெற்றிலை",
+    "ml": "വെറ്റില"
+   },
+   "price_unit": "quintal"
+  },
+  {
+   "id": "guar_seed",
+   "category": "commercial",
+   "shelf_life_days": 365,
+   "seasons": [
+    "kharif"
+   ],
+   "aliases": [
+    "guar seed(cluster beans seed)",
+    "guar seed",
+    "guar",
+    "guar gum"
+   ],
+   "names": {
+    "en": "Guar Seed",
+    "hi": "ग्वार बीज",
+    "mr": "गवार बी"
+   },
+   "price_unit": "quintal"
+  }
+ ]
+}
